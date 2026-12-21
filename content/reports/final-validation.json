@@ -1,0 +1,13 @@
+{
+  "validatedAt": "2026-12-11T13:12:55.657Z",
+  "lessonFiles": 142,
+  "uniqueIds": true,
+  "schemaInvalid": 0,
+  "duplicateIds": [],
+  "missingFields": [],
+  "invalidAnswers": [],
+  "archiveLessonCount": 142,
+  "archiveMatches": true,
+  "missingAudioCount": 142,
+  "passed": true
+}

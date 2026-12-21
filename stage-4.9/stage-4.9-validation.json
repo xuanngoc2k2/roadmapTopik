@@ -1,0 +1,29 @@
+{
+  "stage": "4.9",
+  "migrationFile": "supabase/migrations/202612120001_migration_remediation.sql",
+  "migrationExecuted": false,
+  "remoteSchemaVerified": false,
+  "frozenCurriculumModified": false,
+  "testExecution": "STATIC_AUTHORS_ONLY",
+  "assessmentCoverage": {
+    "completeLessons": 0,
+    "partialLessons": 142,
+    "noAssessmentLessons": 0,
+    "evidence": "Migration 001 seeds exercise shells for all skills and only one quiz question shell; the live migration does not seed reading/listening/grammar/practice question sets across 142 lessons.",
+    "status": "PARTIAL_NOT_COMPLETE"
+  },
+  "streakPolicy": "Asia/Ho_Chi_Minh",
+  "aiMessageOwnershipFix": "FORWARD_MIGRATION_AUTHORED",
+  "reviewSessionTables": "FORWARD_MIGRATION_AUTHORED",
+  "constraints": "FORWARD_MIGRATION_AUTHORED_WITH_PRECHECK",
+  "liveRlsVerified": false,
+  "liveRpcVerified": false,
+  "finalDecision": "REMEDIATION_PARTIALLY_COMPLETE",
+  "unresolvedRisks": [
+    "Remote existing data must pass compatibility prechecks.",
+    "Live migration execution is required.",
+    "Cross-user RLS tests are not executed.",
+    "Database assessment seed coverage remains partial until actual per-skill question mappings are imported separately.",
+    "Supabase CLI and remote migration history remain unverified."
+  ]
+}

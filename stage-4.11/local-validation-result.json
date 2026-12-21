@@ -1,0 +1,24 @@
+{
+  "environment": "disposable local Supabase",
+  "executed": true,
+  "allFiveMigrationsAppliedInOrder": true,
+  "migrationOrder": [
+    "202612110001_stage2.sql",
+    "202612110002_stage2_hardening.sql",
+    "202612110003_gamification.sql",
+    "202612110004_ai_tutor.sql",
+    "202612120001_migration_remediation.sql"
+  ],
+  "schemaCounts": {
+    "publicTables": 24,
+    "publicIndexes": 50,
+    "publicRlsPolicies": 38,
+    "publicFunctions": 7,
+    "publicConstraints": 85,
+    "nonInternalTriggers": 7
+  },
+  "remoteDeployment": false,
+  "remoteSqlExecuted": false,
+  "remoteProof": false,
+  "localStackStopped": true
+}

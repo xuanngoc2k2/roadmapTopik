@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-11T13:05:30.392Z",
+  "lessonsReviewed": 142,
+  "uniqueLessonIds": 142,
+  "duplicateReviewIds": [],
+  "invalidStatuses": [],
+  "correctionProposals": 441,
+  "highPriorityIssues": 426,
+  "sourceVerifiedLessons": 0,
+  "nativeReviewedLessons": 0,
+  "aiReviewedLessons": 142,
+  "readyForHumanReview": 142,
+  "contentWasModified": false,
+  "passed": true
+}

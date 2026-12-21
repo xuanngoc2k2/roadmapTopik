@@ -1,0 +1,9 @@
+{
+  "levelTests": "PASS",
+  "streakUnitTests": "PASS",
+  "achievementCatalog": "IMPLEMENTED_STATIC",
+  "duplicateXpMigration": "IMPLEMENTED_STATIC",
+  "dailyGoalReset": "NOT_TESTED_LIVE",
+  "timezone": "Asia/Ho_Chi_Minh static/policy + local unit tests",
+  "liveSupabase": "BLOCKED"
+}

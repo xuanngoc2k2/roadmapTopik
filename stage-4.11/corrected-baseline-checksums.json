@@ -1,0 +1,15 @@
+{
+  "baseline": "stage-4.11/corrected-baseline/supabase/migrations",
+  "purpose": "Disposable staging bootstrap baseline review copy",
+  "originalsSeparated": true,
+  "changesFromOriginal": [
+    "202612110001_stage2.sql:295: end; -> end if;"
+  ],
+  "files": {
+    "202612110001_stage2.sql": "dc49581dea813e88f538a7875ae4058734a5e4abbc47b7f5cd74118da30333a1",
+    "202612110002_stage2_hardening.sql": "a9d2f29647edec97b2789360888a86cf85a7aa1d97fc004d67b92b5add5a1e24",
+    "202612110003_gamification.sql": "afdd6daebd597a2b27c55d1d12314340f907047ce8b7f871c805fc2be60cc41d",
+    "202612110004_ai_tutor.sql": "97807aba1311962e847ad10c915a92141a579451bb5ed7e56ab0030d52cdc571",
+    "202612120001_migration_remediation.sql": "f85bb32826ec68a1c098c12ea7b6315c4dc8b6c7b765ccc8d323892e5d2c3a17"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "stage": "4.13",
+  "packageStatus": "PREPARATION_ONLY",
+  "executionAuthorized": false,
+  "correctedBaseline": "stage-4.11/corrected-baseline/supabase/migrations",
+  "remediationMigration": "supabase/migrations/202612120001_migration_remediation.sql",
+  "migrationOrder": [
+    "202612110001_stage2.sql",
+    "202612110002_stage2_hardening.sql",
+    "202612110003_gamification.sql",
+    "202612110004_ai_tutor.sql",
+    "202612120001_migration_remediation.sql"
+  ],
+  "baselineCorrections": [
+    {
+      "file": "202612110001_stage2.sql",
+      "line": 295,
+      "change": "end; -> end if;",
+      "scope": "isolated corrected baseline copy only"
+    }
+  ],
+  "originalMigrationFiles": "supabase/migrations",
+  "originalMigrationChecksums": "stage-4.11/archive/original-migrations-20261212/SHA256SUMS",
+  "curriculumFreeze": "content/lessons and frozen snapshot checksums remain unchanged",
+  "preApplyBackup": "backups/stage4.9-remediation-preapply-20261212.tgz",
+  "prohibitedActions": [
+    "db push",
+    "db reset",
+    "migration repair",
+    "remote SQL execution",
+    "destructive SQL",
+    "curriculum modification"
+  ]
+}

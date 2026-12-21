@@ -1,0 +1,18 @@
+{
+  "validatedAt": "2026-12-11T17:17:27.729Z",
+  "missingDeliverables": [],
+  "frozenChecksumStatus": "PASS",
+  "lessonCount": 142,
+  "environmentStatus": "BLOCKED_MISSING_SUPABASE_AND_AI_CREDENTIALS",
+  "supabaseLiveStatus": "BLOCKED",
+  "aiProviderLiveStatus": "BLOCKED",
+  "browserE2eStatus": "PARTIAL_MOCKED",
+  "responsiveStatus": "NOT_TESTED",
+  "accessibilityStatus": "NOT_TESTED",
+  "listeningAssetStatus": "PENDING_ALL_142",
+  "academicHumanReviewStatus": "PENDING",
+  "p0OpenIssues": 2,
+  "p1OpenIssues": 2,
+  "releaseDecision": "READY_FOR_INTERNAL_TESTING_ONLY",
+  "passed": true
+}

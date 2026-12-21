@@ -1,0 +1,34 @@
+[
+  {
+    "severity": "CRITICAL",
+    "issue": "Live Supabase credentials unavailable; live RLS, auth, persistence, concurrency and RPC authorization are untested."
+  },
+  {
+    "severity": "CRITICAL",
+    "issue": "No real AI provider key configured; live inference, Korean quality and timeout behavior remain untested."
+  },
+  {
+    "severity": "HIGH",
+    "issue": "All 142 lessons lack verified listening audio."
+  },
+  {
+    "severity": "HIGH",
+    "issue": "Frozen curriculum has not received native-speaker or official-source academic verification."
+  },
+  {
+    "severity": "HIGH",
+    "issue": "Gamification and AI server migrations require live staging application and testing."
+  },
+  {
+    "severity": "MEDIUM",
+    "issue": "Browser E2E and responsive/accessibility testing have not been completed."
+  },
+  {
+    "severity": "MEDIUM",
+    "issue": "Password reset is not implemented."
+  },
+  {
+    "severity": "MEDIUM",
+    "issue": "AI conversations and error notebook server persistence have not been live-verified."
+  }
+]

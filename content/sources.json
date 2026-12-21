@@ -1,0 +1,22 @@
+{
+  "primary": [
+    {
+      "title": "한국어능력시험(TOPIK) Ⅱ 합격 레시피",
+      "author": "이태환",
+      "localPath": "recipe/Bản sao của 한국어능력시험 토픽 2 합격 레시피 by 이태환 (z-lib.org).pdf",
+      "status": "analyzed",
+      "usage": "Reference for TOPIK question formats, level-specific difficulty, listening/reading categories, and Writing 51–54 structure. Original lessons are not reproduced verbatim."
+    }
+  ],
+  "supplementaryMissing": [
+    { "title": "King Sejong Institute Intermediate Korean 3–4", "status": "missing", "neededFor": "Supplementary vocabulary, grammar, reading, listening, and audio verification" }
+  ],
+  "officialMissing": [
+    { "title": "Official TOPIK past papers", "status": "missing", "neededFor": "Authentic difficulty calibration and answer-key verification" }
+  ],
+  "generatedCurriculum": {
+    "status": "generated-structural-draft",
+    "claim": "142 original lesson shells contain structured educational content, but native-speaker/official-source review is still required before production publication.",
+    "copyrightPolicy": "No copyrighted textbook passages or exercise content are reproduced verbatim."
+  }
+}

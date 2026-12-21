@@ -1,0 +1,26 @@
+{
+  "lessonCount": 142,
+  "uniqueLessonCount": 142,
+  "duplicateLessonIds": [],
+  "sequentialDayNumbers": true,
+  "requiredSectionIssues": [],
+  "invalidAnswerReferences": [],
+  "duplicateQuestionIds": [],
+  "missingListeningCount": 142,
+  "missingListeningSample": [
+    "topik2-day-1",
+    "topik2-day-2",
+    "topik2-day-3",
+    "topik2-day-4",
+    "topik2-day-5",
+    "topik2-day-6",
+    "topik2-day-7",
+    "topik2-day-8",
+    "topik2-day-9",
+    "topik2-day-10"
+  ],
+  "checksumsMatch": true,
+  "archiveMatches": true,
+  "frozenVersion": "curriculum-freeze-20261211-v1",
+  "status": "PASS"
+}

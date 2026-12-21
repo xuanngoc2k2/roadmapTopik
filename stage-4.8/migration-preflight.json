@@ -1,0 +1,55 @@
+{
+  "stage": "4.8",
+  "status": "NEEDS_MIGRATION_FIXES",
+  "migrationCount": 4,
+  "migrations": [
+    "202612110001_stage2.sql",
+    "202612110002_stage2_hardening.sql",
+    "202612110003_gamification.sql",
+    "202612110004_ai_tutor.sql"
+  ],
+  "environment": {
+    "supabaseUrlPresent": true,
+    "publishableKeyPresent": true,
+    "secretValuesReproduced": false,
+    "liveDatabaseVerified": false,
+    "supabaseCliInstalled": false
+  },
+  "risks": [
+    {
+      "severity": "CRITICAL",
+      "area": "streak_timezone",
+      "finding": "Stage 2 uses current_date while gamification uses Asia/Ho_Chi_Minh, allowing inconsistent streak behavior.",
+      "migrationFixRequired": true
+    },
+    {
+      "severity": "CRITICAL",
+      "area": "assessment_completion",
+      "finding": "Seeded exercise coverage may leave vocabulary, grammar, reading, listening, practice and writing sections with no server-passing questions or rubric evidence.",
+      "migrationFixRequired": true
+    },
+    {
+      "severity": "HIGH",
+      "area": "ai_messages_rls",
+      "finding": "INSERT policy on ai_messages does not prove that conversation_id belongs to the authenticated user.",
+      "migrationFixRequired": true
+    },
+    {
+      "severity": "HIGH",
+      "area": "gamification_event_validation",
+      "finding": "Review-session and activity event server validation requires existing attempt or review records that may not be fully created.",
+      "migrationFixRequired": true
+    },
+    {
+      "severity": "MEDIUM",
+      "area": "progress_constraints",
+      "finding": "Streak and daily goal progress columns lack non-negative constraints.",
+      "migrationFixRequired": true
+    }
+  ],
+  "migrationsExecuted": false,
+  "remoteSchemaVerified": false,
+  "curriculumModified": false,
+  "finalDecision": "NEEDS_MIGRATION_FIXES",
+  "nextAction": "Fix the critical migration dependencies, then return for a new preflight."
+}

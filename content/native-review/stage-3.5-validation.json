@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-11T13:23:56.536Z",
+  "snapshotVersion": "curriculum-freeze-20261211-v1",
+  "lessonCount": 142,
+  "duplicateLessonIds": [],
+  "archiveMatches": true,
+  "lessonChecksumsMatch": true,
+  "archiveChecksumMatches": true,
+  "issueGroupsPrepared": 18,
+  "triageIssueGroups": 18,
+  "allIssueGroupsAccounted": true,
+  "noFalselyReviewedIssues": true,
+  "reviewerWorksheetRows": 18,
+  "relatedLessons": 142,
+  "originalContentModified": false,
+  "passed": true
+}

@@ -1,0 +1,62 @@
+{
+  "validatedAt": "2026-12-11T13:29:06.876Z",
+  "frozenVersion": "curriculum-freeze-20261211-v1",
+  "deliverableFilesMissing": [],
+  "batches": 8,
+  "batchIssueItems": 18,
+  "triageIssueGroups": 18,
+  "allIssueGroupsAccounted": true,
+  "lessonCount": 142,
+  "duplicateLessonIds": [],
+  "frozenLessonChecksumsMatch": true,
+  "frozenArchiveChecksumMatches": true,
+  "frozenContentModified": false,
+  "importValidatorTests": {
+    "validDuplicate": {
+      "valid": false,
+      "errorCodes": [
+        "DUPLICATE_FEEDBACK"
+      ]
+    },
+    "unknownIssue": {
+      "valid": false,
+      "errorCodes": [
+        "UNKNOWN_ISSUE_ID"
+      ]
+    },
+    "unknownLesson": {
+      "valid": false,
+      "errorCodes": [
+        "UNKNOWN_LESSON_ID"
+      ]
+    },
+    "missingReviewer": {
+      "valid": false,
+      "errorCodes": [
+        "SCHEMA_ERROR"
+      ]
+    },
+    "unapprovedCorrection": {
+      "valid": false,
+      "errorCodes": [
+        "UNAPPROVED_CORRECTION"
+      ]
+    },
+    "conflictingDecisions": {
+      "valid": false,
+      "errorCodes": [
+        "CONFLICTING_APPROVED_DECISIONS"
+      ]
+    },
+    "rollback": {
+      "valid": true,
+      "errorCodes": []
+    },
+    "versionComparison": {
+      "valid": true,
+      "errorCodes": []
+    }
+  },
+  "testsPassed": true,
+  "passed": true
+}

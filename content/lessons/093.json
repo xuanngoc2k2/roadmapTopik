@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0",
+  "id": "topik2-day-93",
+  "day": 93,
+  "date": "2027-03-12",
+  "phase": 4,
+  "title": "Khoa học và công nghệ",
+  "subtitle": "Tập trung 과학과 기술",
+  "difficulty": "TOPIK 3-4 intermediate",
+  "sourceBasis": [
+    "TOPIK Recipe TOPIK II — cấu trúc câu hỏi và chiến thuật",
+    "Nội dung học thuật gốc được xây dựng riêng cho hành trình này"
+  ],
+  "review": false,
+  "vocabulary": [
+    {
+      "korean": "설치하다",
+      "vietnamese": "cài đặt",
+      "example": "「설치하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「설치하다」 được dùng để mô tả tình huống liên quan đến cài đặt.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "오류",
+      "vietnamese": "lỗi",
+      "example": "「오류」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「오류」 được dùng để mô tả tình huống liên quan đến lỗi.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "성능",
+      "vietnamese": "hiệu suất",
+      "example": "「성능」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「성능」 được dùng để mô tả tình huống liên quan đến hiệu suất.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "도구",
+      "vietnamese": "công cụ",
+      "example": "「도구」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「도구」 được dùng để mô tả tình huống liên quan đến công cụ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "과학",
+      "vietnamese": "khoa học",
+      "example": "「과학」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「과학」 được dùng để mô tả tình huống liên quan đến khoa học.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "기술",
+      "vietnamese": "công nghệ",
+      "example": "「기술」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「기술」 được dùng để mô tả tình huống liên quan đến công nghệ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "데이터",
+      "vietnamese": "dữ liệu",
+      "example": "「데이터」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「데이터」 được dùng để mô tả tình huống liên quan đến dữ liệu.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "연구하다",
+      "vietnamese": "nghiên cứu",
+      "example": "「연구하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「연구하다」 được dùng để mô tả tình huống liên quan đến nghiên cứu.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "실험",
+      "vietnamese": "thí nghiệm",
+      "example": "「실험」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「실험」 được dùng để mô tả tình huống liên quan đến thí nghiệm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "개발하다",
+      "vietnamese": "phát triển",
+      "example": "「개발하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「개발하다」 được dùng để mô tả tình huống liên quan đến phát triển.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "혁신",
+      "vietnamese": "đổi mới",
+      "example": "「혁신」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「혁신」 được dùng để mô tả tình huống liên quan đến đổi mới.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "인공지능",
+      "vietnamese": "trí tuệ nhân tạo",
+      "example": "「인공지능」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「인공지능」 được dùng để mô tả tình huống liên quan đến trí tuệ nhân tạo.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "자동화",
+      "vietnamese": "tự động hóa",
+      "example": "「자동화」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「자동화」 được dùng để mô tả tình huống liên quan đến tự động hóa.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "효율",
+      "vietnamese": "hiệu quả",
+      "example": "「효율」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「효율」 được dùng để mô tả tình huống liên quan đến hiệu quả.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "보안",
+      "vietnamese": "bảo mật",
+      "example": "「보안」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「보안」 được dùng để mô tả tình huống liên quan đến bảo mật.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "개인정보",
+      "vietnamese": "thông tin cá nhân",
+      "example": "「개인정보」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「개인정보」 được dùng để mô tả tình huống liên quan đến thông tin cá nhân.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "기능",
+      "vietnamese": "chức năng",
+      "example": "「기능」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「기능」 được dùng để mô tả tình huống liên quan đến chức năng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "활용하다",
+      "vietnamese": "vận dụng",
+      "example": "「활용하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「활용하다」 được dùng để mô tả tình huống liên quan đến vận dụng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "접속하다",
+      "vietnamese": "truy cập",
+      "example": "「접속하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「접속하다」 được dùng để mô tả tình huống liên quan đến truy cập.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "다운로드하다",
+      "vietnamese": "tải xuống",
+      "example": "「다운로드하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「다운로드하다」 được dùng để mô tả tình huống liên quan đến tải xuống.",
+      "masteryTarget": 80,
+      "review": true
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "-(으)ㄹ까 봐",
+      "vietnamese": "Lo rằng…",
+      "example": "늦을까 봐 일찍 출발했습니다.",
+      "exampleVietnamese": "Lo sợ sẽ muộn nên tôi khởi hành sớm.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Khoa học và công nghệ”."
+    },
+    {
+      "pattern": "-기는커녕",
+      "vietnamese": "Đừng nói đến… còn…",
+      "example": "읽기는커녕 단어도 기억하지 못했습니다.",
+      "exampleVietnamese": "Đừng nói đến đọc, thậm chí tôi không nhớ từ.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Khoa học và công nghệ”."
+    },
+    {
+      "pattern": "-고 말다",
+      "vietnamese": "Cuối cùng đã… (ngoài ý muốn)",
+      "example": "소식을 늦게 알고 말았습니다.",
+      "exampleVietnamese": "Cuối cùng tôi biết tin hơi muộn.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Khoa học và công nghệ”."
+    }
+  ],
+  "reading": {
+    "passageKorean": "여러 분야의 전문가들은 꾸준한 계획과 점검이 장기적인 변화를 만든다고 말합니다. 한 번의 노력을 실행한 뒤 멈추는 것보다 작은 목표를 반복하고 결과를 기록하는 방식이 효과적입니다. 이때 개인의 상황에 맞는 기준을 세워야 합니다. 따라서 성과를 판단할 때는 장단점을 함께 살피고 다음 계획을 현실적으로 조정하는 태도가 필요합니다.",
+    "passageVietnamese": "Nội dung gốc do chương trình biên soạn lại bằng ngôn ngữ học thuật thân thiện, nhằm rèn luyện chiến lược đọc hiểu TOPIK cấp trung cấp mà không sao chép tài liệu có bản quyền.",
+    "questions": [
+      {
+        "id": "r-93-1",
+        "prompt": "Ý chính của đoạn văn là gì?",
+        "options": [
+          "Chỉ nên dùng một phương pháp",
+          "Lập kế hoạch và điều chỉnh theo tình huống",
+          "Không cần so sánh dữ liệu",
+          "Tránh mọi thay đổi"
+        ],
+        "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+        "explanation": "Đoạn văn nhấn mạnh kế hoạch, thực hiện đều đặn và linh hoạt theo tình huống."
+      },
+      {
+        "id": "r-93-2",
+        "prompt": "Điều gì được xem là yếu tố quan trọng?",
+        "options": [
+          "Tìm lựa chọn tốt hơn",
+          "Tránh so sánh",
+          "Chỉ dựa vào may mắn",
+          "Không học hỏi"
+        ],
+        "correctAnswer": "Tìm lựa chọn tốt hơn",
+        "explanation": "So sánh kinh nghiệm và dữ liệu là một trong các biện pháp được đề cập."
+      }
+    ]
+  },
+  "listening": {
+    "transcriptKorean": "오늘의 주제는 과학과 기술입니다. 작은 습관을 만들고 매주 점검하면 목표를 실천하는 데 도움이 됩니다. 어려운 점이 있으면 같은 상황의 다른 경험을 참고하고 필요한 지원을 요청하세요.",
+    "transcriptVietnamese": "Chủ đề hôm nay là Khoa học và công nghệ. Việc tạo thói quen nhỏ và kiểm tra mỗi tuần giúp thực hiện mục tiêu dễ hơn. Nếu gặp khó khăn, hãy tham khảo kinh nghiệm trong tình huống tương tự và yêu cầu hỗ trợ cần thiết.",
+    "audioUrl": "",
+    "questions": [
+      {
+        "id": "l-93-1",
+        "prompt": "Người nói khuyên điều gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Bản transcript đề xuất thói quen nhỏ và kiểm tra mỗi tuần."
+      }
+    ],
+    "audioStatus": "Missing working licensed audio source"
+  },
+  "writing": {
+    "question": 52,
+    "type": "explanatory",
+    "prompt": "Viết khoảng 200–300 chữ phân tích hoặc giải thích chủ đề Khoa học và công nghệ bằng tiếng Hàn.",
+    "rubric": [
+      "Trả lời đúng chủ đề",
+      "Sử dụng dữ liệu/so sánh hợp lý",
+      "Cấu trúc 3 phần",
+      "Ngữ pháp chính xác",
+      "Khoảng 200–300 chữ"
+    ]
+  },
+  "practice": [
+    {
+      "id": "q-93-1",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-(으)ㄹ까 봐",
+        "-(으)ㄹ수록",
+        "-고 나서",
+        "-는 바람에"
+      ],
+      "correctAnswer": "-(으)ㄹ까 봐",
+      "explanation": "Cấu trúc -(으)ㄹ까 봐 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-93-2",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-기는커녕",
+        "-아/어 놓다",
+        "-(으)ㄴ/는 반면에",
+        "-았/었더라면"
+      ],
+      "correctAnswer": "-기는커녕",
+      "explanation": "Cấu trúc -기는커녕 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-93-3",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-93-4",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-93-5",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-93-6",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-93-7",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “데이터”?",
+      "options": [
+        "dữ liệu",
+        "trí tuệ nhân tạo",
+        "thông tin cá nhân",
+        "tải xuống"
+      ],
+      "correctAnswer": "dữ liệu",
+      "explanation": "“데이터” có nghĩa là dữ liệu."
+    },
+    {
+      "id": "q-93-8",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “연구하다”?",
+      "options": [
+        "nghiên cứu",
+        "tự động hóa",
+        "chức năng",
+        "cài đặt"
+      ],
+      "correctAnswer": "nghiên cứu",
+      "explanation": "“연구하다” có nghĩa là nghiên cứu."
+    }
+  ],
+  "assessment": {
+    "passingCriteria": {
+      "vocabulary": 80,
+      "grammar": 80,
+      "reading": 70,
+      "listening": 70,
+      "writing": "submittedAndRubricPasses",
+      "practice": 80,
+      "finalQuiz": 80
+    },
+    "dailyQuiz": [
+      {
+        "id": "quiz-93-q-93-6",
+        "skill": "listening",
+        "prompt": "Nội dung nghe đề xuất làm gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+      },
+      {
+        "id": "quiz-93-q-93-7",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “데이터”?",
+        "options": [
+          "dữ liệu",
+          "trí tuệ nhân tạo",
+          "thông tin cá nhân",
+          "tải xuống"
+        ],
+        "correctAnswer": "dữ liệu",
+        "explanation": "“데이터” có nghĩa là dữ liệu."
+      },
+      {
+        "id": "quiz-93-q-93-8",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “연구하다”?",
+        "options": [
+          "nghiên cứu",
+          "tự động hóa",
+          "chức năng",
+          "cài đặt"
+        ],
+        "correctAnswer": "nghiên cứu",
+        "explanation": "“연구하다” có nghĩa là nghiên cứu."
+      }
+    ]
+  },
+  "sourceStatus": "Cannot verify source — external textbook verification pending",
+  "nativeSpeakerReview": "Not performed"
+}

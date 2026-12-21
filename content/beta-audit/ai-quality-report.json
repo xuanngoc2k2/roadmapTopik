@@ -1,0 +1,9 @@
+{
+  "providerCredentials": "BLOCKED",
+  "mockProvider": "PASS",
+  "structuredValidation": "PASS",
+  "malformedProviderTest": "IMPLEMENTED_NOT_LIVE",
+  "writingRubric": "IMPLEMENTED",
+  "nativeKoreanReview": "NOT_TESTED",
+  "officialSourceClaims": "NONE"
+}

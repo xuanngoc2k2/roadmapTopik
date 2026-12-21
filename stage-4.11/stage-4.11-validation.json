@@ -1,0 +1,67 @@
+{
+  "stage": "4.11",
+  "reviewType": "independent-baseline-review",
+  "projectRef": "pzloihvuvqkbwnclkhlz",
+  "projectName": "topik-ii-staging",
+  "organizationName": "topik-ii-platform",
+  "organizationRef": "vjjqzqhxvkobghyivytx",
+  "originalMigrationsPreserved": true,
+  "finalDecision": "BLOCKED",
+  "projectIdentity": {
+    "dashboardNameConfirmed": true,
+    "dashboardRefConfirmed": true,
+    "dashboardRegionConfirmed": "ap-southeast-2",
+    "dashboardStatusConfirmed": "Healthy",
+    "dashboardNoMigrationsConfirmed": true,
+    "dashboardOwnerConfirmed": "xuanngoc2k2@gmail.com",
+    "dashboardFormalEnvironmentFieldAvailable": false,
+    "cliEnvironmentClassification": "production",
+    "stagingIntentIndependentlyConfirmed": false,
+    "previousProjectLinked": false,
+    "previousProjectRef": "gohhwhlrxspqpegjjiie"
+  },
+  "originalReview": {
+    "checksumManifest": "stage-4.11/original-migration-checksums.json",
+    "syntaxDefect": "202612110001_stage2.sql:295 uses end; instead of end if;",
+    "historicalFilesModified": false,
+    "destructiveOperationsFound": false,
+    "dependencyOrderVerified": true,
+    "otherSyntaxDefectsFound": false
+  },
+  "correctedBaseline": {
+    "path": "stage-4.11/corrected-baseline/supabase/migrations",
+    "checksumManifest": "stage-4.11/corrected-baseline-checksums.json",
+    "singleChange": "202612110001_stage2.sql:295: end; -> end if;",
+    "separateFromOriginals": true
+  },
+  "correctedBaselineLocalTest": {
+    "executed": true,
+    "allFiveMigrationsAppliedInOrder": true,
+    "publicTablesCreated": 24,
+    "publicIndexesCreated": 50,
+    "publicPoliciesCreated": 38,
+    "publicFunctionsCreated": 7,
+    "publicConstraintsCreated": 85,
+    "nonInternalTriggersCreated": 7,
+    "remoteProof": false,
+    "localDatabaseResetUsed": false,
+    "remoteDatabaseTouched": false,
+    "localStackStopped": true
+  },
+  "securityReview": {
+    "ownershipPoliciesReviewed": true,
+    "rpcPermissionsReviewed": true,
+    "securityDefinerFunctionsReviewed": true,
+    "foreignKeysAndConstraintsReviewed": true,
+    "idempotencyReviewed": true,
+    "rollbackStrategy": "Forward migration or approved restore; no migration repair"
+  },
+  "deploymentAuthorization": false,
+  "blockingReasons": [
+    "Dashboard does not expose a formal staging/production environment field",
+    "Supabase CLI still reports environment=production",
+    "Remote migration history remains empty",
+    "Remote compatibility has not been proven",
+    "Local corrected-baseline success is insufficient for deployment authorization"
+  ]
+}

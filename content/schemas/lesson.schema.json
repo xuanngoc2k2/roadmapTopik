@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://topikway.local/schemas/lesson.schema.json",
+  "title": "TOPIK II daily lesson",
+  "type": "object",
+  "required": ["schemaVersion","id","day","date","phase","title","vocabulary","grammar","reading","listening","writing","practice","assessment"],
+  "properties": {
+    "schemaVersion":{"type":"string"},"id":{"type":"string","pattern":"^topik2-day-[0-9]+$"},"day":{"type":"integer","minimum":1,"maximum":142},"date":{"type":"string","format":"date"},"phase":{"type":"integer","minimum":1,"maximum":6},"title":{"type":"string","minLength":1},"subtitle":{"type":"string"},"difficulty":{"type":"string"},"review":{"type":"boolean"},
+    "vocabulary":{"type":"array","minItems":15,"maxItems":25,"items":{"type":"object","required":["korean","vietnamese","example","exampleVietnamese","masteryTarget"],"properties":{"korean":{"type":"string","minLength":1},"vietnamese":{"type":"string","minLength":1},"example":{"type":"string"},"exampleVietnamese":{"type":"string"},"masteryTarget":{"type":"integer"}}}},
+    "grammar":{"type":"array","minItems":2,"maxItems":4,"items":{"type":"object","required":["pattern","vietnamese","example","exampleVietnamese","explanation"]}},
+    "reading":{"type":"object","required":["passageKorean","passageVietnamese","questions"]},
+    "listening":{"type":"object","required":["transcriptKorean","transcriptVietnamese","audioUrl","questions"]},
+    "writing":{"type":"object","required":["question","type","prompt","rubric"]},
+    "practice":{"type":"array","minItems":8,"items":{"type":"object","required":["id","skill","prompt","options","correctAnswer","explanation"]}},
+    "assessment":{"type":"object","required":["passingCriteria","dailyQuiz"]}
+  },
+  "additionalProperties":true
+}

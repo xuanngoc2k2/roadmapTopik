@@ -1,0 +1,19 @@
+{
+  "stage": "4.6",
+  "frozenVersion": "curriculum-freeze-20261211-v1",
+  "lessons": 142,
+  "nativeReviewedLessons": 0,
+  "sourceVerifiedLessons": 0,
+  "aiReviewedLessons": 142,
+  "reviewStatus": "human workflow pending",
+  "backlog": {
+    "grammar": 142,
+    "vocabulary": 142,
+    "reading": 142,
+    "listening": 142,
+    "writing": 142,
+    "translation": 142,
+    "answer_keys": 142,
+    "TOPIK_alignment": 142
+  }
+}

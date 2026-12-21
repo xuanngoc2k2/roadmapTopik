@@ -1,0 +1,15 @@
+{
+  "registration": "NOT_TESTED",
+  "login": "NOT_TESTED",
+  "learningPath": "MOCKED_STATIC",
+  "day1SevenActivities": "MOCKED_STATIC",
+  "answerSubmission": "MOCKED_AND_SMOKE_TESTED",
+  "finalQuiz": "MOCKED_AND_SMOKE_TESTED",
+  "xp": "NOT_TESTED_LIVE",
+  "streak": "NOT_TESTED_LIVE",
+  "unlocking": "NOT_TESTED_LIVE",
+  "refreshResume": "LOCAL_STORE_TESTED",
+  "dashboard": "STATIC_PASS",
+  "aiTutor": "MOCKED_SMOKE_TESTED",
+  "writing": "NOT_TESTED_LIVE"
+}

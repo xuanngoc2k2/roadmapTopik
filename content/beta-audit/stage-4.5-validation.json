@@ -1,0 +1,13 @@
+{
+  "validatedAt": "2026-12-11T17:09:54.359Z",
+  "curriculum": "PASS",
+  "frozenChecksums": "PASS",
+  "archiveMatches": true,
+  "liveSupabase": "BLOCKED",
+  "liveAiProvider": "BLOCKED",
+  "productionBuild": "PASS",
+  "releaseDecision": "READY_FOR_INTERNAL_TESTING_ONLY",
+  "criticalIssues": 2,
+  "deliverablesGenerated": true,
+  "passed": true
+}

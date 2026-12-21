@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0",
+  "id": "topik2-day-83",
+  "day": 83,
+  "date": "2027-03-02",
+  "phase": 4,
+  "title": "Sức khỏe và tâm lý",
+  "subtitle": "Tập trung 건강과 심리",
+  "difficulty": "TOPIK 3-4 intermediate",
+  "sourceBasis": [
+    "TOPIK Recipe TOPIK II — cấu trúc câu hỏi và chiến thuật",
+    "Nội dung học thuật gốc được xây dựng riêng cho hành trình này"
+  ],
+  "review": false,
+  "vocabulary": [
+    {
+      "korean": "약",
+      "vietnamese": "thuốc",
+      "example": "「약」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「약」 được dùng để mô tả tình huống liên quan đến thuốc.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "수면",
+      "vietnamese": "giấc ngủ",
+      "example": "「수면」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「수면」 được dùng để mô tả tình huống liên quan đến giấc ngủ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "스트레스",
+      "vietnamese": "căng thẳng",
+      "example": "「스트레스」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「스트레스」 được dùng để mô tả tình huống liên quan đến căng thẳng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "긴장하다",
+      "vietnamese": "lo lắng",
+      "example": "「긴장하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「긴장하다」 được dùng để mô tả tình huống liên quan đến lo lắng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "안정하다",
+      "vietnamese": "ổn định",
+      "example": "「안정하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「안정하다」 được dùng để mô tả tình huống liên quan đến ổn định.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "식습관",
+      "vietnamese": "thói quen ăn uống",
+      "example": "「식습관」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「식습관」 được dùng để mô tả tình huống liên quan đến thói quen ăn uống.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "영양",
+      "vietnamese": "dinh dưỡng",
+      "example": "「영양」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「영양」 được dùng để mô tả tình huống liên quan đến dinh dưỡng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "면역",
+      "vietnamese": "miễn dịch",
+      "example": "「면역」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「면역」 được dùng để mô tả tình huống liên quan đến miễn dịch.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "회복하다",
+      "vietnamese": "phục hồi",
+      "example": "「회복하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「회복하다」 được dùng để mô tả tình huống liên quan đến phục hồi.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "생활하다",
+      "vietnamese": "sống",
+      "example": "「생활하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「생활하다」 được dùng để mô tả tình huống liên quan đến sống.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "증가하다",
+      "vietnamese": "tăng",
+      "example": "「증가하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「증가하다」 được dùng để mô tả tình huống liên quan đến tăng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "감소하다",
+      "vietnamese": "giảm",
+      "example": "「감소하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「감소하다」 được dùng để mô tả tình huống liên quan đến giảm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "의지",
+      "vietnamese": "ý chí",
+      "example": "「의지」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「의지」 được dùng để mô tả tình huống liên quan đến ý chí.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "습관",
+      "vietnamese": "thói quen",
+      "example": "「습관」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「습관」 được dùng để mô tả tình huống liên quan đến thói quen.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "건강",
+      "vietnamese": "sức khỏe",
+      "example": "「건강」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「건강」 được dùng để mô tả tình huống liên quan đến sức khỏe.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "운동하다",
+      "vietnamese": "tập thể dục",
+      "example": "「운동하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「운동하다」 được dùng để mô tả tình huống liên quan đến tập thể dục.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "증상",
+      "vietnamese": "triệu chứng",
+      "example": "「증상」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「증상」 được dùng để mô tả tình huống liên quan đến triệu chứng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "진료하다",
+      "vietnamese": "khám",
+      "example": "「진료하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「진료하다」 được dùng để mô tả tình huống liên quan đến khám.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "예방하다",
+      "vietnamese": "phòng ngừa",
+      "example": "「예방하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「예방하다」 được dùng để mô tả tình huống liên quan đến phòng ngừa.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "치료하다",
+      "vietnamese": "điều trị",
+      "example": "「치료하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「치료하다」 được dùng để mô tả tình huống liên quan đến điều trị.",
+      "masteryTarget": 80,
+      "review": true
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "-는 한",
+      "vietnamese": "Miễn là… / với điều kiện…",
+      "example": "노력하는 한 포기하지 않습니다.",
+      "exampleVietnamese": "Miễn là nỗ lực thì tôi không bỏ cuộc.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Sức khỏe và tâm lý”."
+    },
+    {
+      "pattern": "-을 따름이다",
+      "vietnamese": "Chỉ có thể… / chính là…",
+      "example": "도움을 요청할 따름입니다.",
+      "exampleVietnamese": "Chỉ còn cách yêu cầu sự hỗ trợ.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Sức khỏe và tâm lý”."
+    },
+    {
+      "pattern": "-(으)므로",
+      "vietnamese": "Vì… nên…",
+      "example": "여유가 없으므로 계획을 간소화했습니다.",
+      "exampleVietnamese": "Vì không có thời gian nên tôi rút gọn kế hoạch.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Sức khỏe và tâm lý”."
+    }
+  ],
+  "reading": {
+    "passageKorean": "여러 분야의 전문가들은 꾸준한 계획과 점검이 장기적인 변화를 만든다고 말합니다. 한 번의 노력을 실행한 뒤 멈추는 것보다 작은 목표를 반복하고 결과를 기록하는 방식이 효과적입니다. 이때 개인의 상황에 맞는 기준을 세워야 합니다. 따라서 성과를 판단할 때는 장단점을 함께 살피고 다음 계획을 현실적으로 조정하는 태도가 필요합니다.",
+    "passageVietnamese": "Nội dung gốc do chương trình biên soạn lại bằng ngôn ngữ học thuật thân thiện, nhằm rèn luyện chiến lược đọc hiểu TOPIK cấp trung cấp mà không sao chép tài liệu có bản quyền.",
+    "questions": [
+      {
+        "id": "r-83-1",
+        "prompt": "Ý chính của đoạn văn là gì?",
+        "options": [
+          "Chỉ nên dùng một phương pháp",
+          "Lập kế hoạch và điều chỉnh theo tình huống",
+          "Không cần so sánh dữ liệu",
+          "Tránh mọi thay đổi"
+        ],
+        "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+        "explanation": "Đoạn văn nhấn mạnh kế hoạch, thực hiện đều đặn và linh hoạt theo tình huống."
+      },
+      {
+        "id": "r-83-2",
+        "prompt": "Điều gì được xem là yếu tố quan trọng?",
+        "options": [
+          "Tìm lựa chọn tốt hơn",
+          "Tránh so sánh",
+          "Chỉ dựa vào may mắn",
+          "Không học hỏi"
+        ],
+        "correctAnswer": "Tìm lựa chọn tốt hơn",
+        "explanation": "So sánh kinh nghiệm và dữ liệu là một trong các biện pháp được đề cập."
+      }
+    ]
+  },
+  "listening": {
+    "transcriptKorean": "오늘의 주제는 건강과 심리입니다. 작은 습관을 만들고 매주 점검하면 목표를 실천하는 데 도움이 됩니다. 어려운 점이 있으면 같은 상황의 다른 경험을 참고하고 필요한 지원을 요청하세요.",
+    "transcriptVietnamese": "Chủ đề hôm nay là Sức khỏe và tâm lý. Việc tạo thói quen nhỏ và kiểm tra mỗi tuần giúp thực hiện mục tiêu dễ hơn. Nếu gặp khó khăn, hãy tham khảo kinh nghiệm trong tình huống tương tự và yêu cầu hỗ trợ cần thiết.",
+    "audioUrl": "",
+    "questions": [
+      {
+        "id": "l-83-1",
+        "prompt": "Người nói khuyên điều gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Bản transcript đề xuất thói quen nhỏ và kiểm tra mỗi tuần."
+      }
+    ],
+    "audioStatus": "Missing working licensed audio source"
+  },
+  "writing": {
+    "question": 52,
+    "type": "explanatory",
+    "prompt": "Viết khoảng 200–300 chữ phân tích hoặc giải thích chủ đề Sức khỏe và tâm lý bằng tiếng Hàn.",
+    "rubric": [
+      "Trả lời đúng chủ đề",
+      "Sử dụng dữ liệu/so sánh hợp lý",
+      "Cấu trúc 3 phần",
+      "Ngữ pháp chính xác",
+      "Khoảng 200–300 chữ"
+    ]
+  },
+  "practice": [
+    {
+      "id": "q-83-1",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-는 한",
+        "-(으)ㄹ 뿐만 아니라",
+        "-(으)ㄹ지라도",
+        "-(으)ㄹ수록"
+      ],
+      "correctAnswer": "-는 한",
+      "explanation": "Cấu trúc -는 한 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-83-2",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-을 따름이다",
+        "-아/어 보니",
+        "-는 한",
+        "-아/어 놓다"
+      ],
+      "correctAnswer": "-을 따름이다",
+      "explanation": "Cấu trúc -을 따름이다 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-83-3",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-83-4",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-83-5",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-83-6",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-83-7",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “영양”?",
+      "options": [
+        "dinh dưỡng",
+        "giảm",
+        "tập thể dục",
+        "điều trị"
+      ],
+      "correctAnswer": "dinh dưỡng",
+      "explanation": "“영양” có nghĩa là dinh dưỡng."
+    },
+    {
+      "id": "q-83-8",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “면역”?",
+      "options": [
+        "miễn dịch",
+        "ý chí",
+        "triệu chứng",
+        "thuốc"
+      ],
+      "correctAnswer": "miễn dịch",
+      "explanation": "“면역” có nghĩa là miễn dịch."
+    }
+  ],
+  "assessment": {
+    "passingCriteria": {
+      "vocabulary": 80,
+      "grammar": 80,
+      "reading": 70,
+      "listening": 70,
+      "writing": "submittedAndRubricPasses",
+      "practice": 80,
+      "finalQuiz": 80
+    },
+    "dailyQuiz": [
+      {
+        "id": "quiz-83-q-83-6",
+        "skill": "listening",
+        "prompt": "Nội dung nghe đề xuất làm gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+      },
+      {
+        "id": "quiz-83-q-83-7",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “영양”?",
+        "options": [
+          "dinh dưỡng",
+          "giảm",
+          "tập thể dục",
+          "điều trị"
+        ],
+        "correctAnswer": "dinh dưỡng",
+        "explanation": "“영양” có nghĩa là dinh dưỡng."
+      },
+      {
+        "id": "quiz-83-q-83-8",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “면역”?",
+        "options": [
+          "miễn dịch",
+          "ý chí",
+          "triệu chứng",
+          "thuốc"
+        ],
+        "correctAnswer": "miễn dịch",
+        "explanation": "“면역” có nghĩa là miễn dịch."
+      }
+    ]
+  },
+  "sourceStatus": "Cannot verify source — external textbook verification pending",
+  "nativeSpeakerReview": "Not performed"
+}

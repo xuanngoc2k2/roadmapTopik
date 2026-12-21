@@ -1,0 +1,15 @@
+[
+  {"key":"first_lesson","title":"Bước khởi đầu","category":"progress","target":1},
+  {"key":"streak_3","title":"Chuỗi 3 ngày","category":"consistency","target":3},
+  {"key":"streak_7","title":"Chuỗi 7 ngày","category":"consistency","target":7},
+  {"key":"streak_14","title":"Chuỗi 14 ngày","category":"consistency","target":14},
+  {"key":"streak_30","title":"Chuỗi 30 ngày","category":"consistency","target":30},
+  {"key":"lessons_7","title":"Tuần đầu tiên","category":"progress","target":7},
+  {"key":"lessons_30","title":"Thời gian đều đặn","category":"progress","target":30},
+  {"key":"lessons_60","title":"Chặng 60 ngày","category":"progress","target":60},
+  {"key":"lessons_100","title":"Tiệm cận đích","category":"progress","target":100},
+  {"key":"lessons_142","title":"Hoàn thành hành trình","category":"progress","target":142},
+  {"key":"quiz_passed","title":"Qua bài kiểm tra","category":"mastery","target":1},
+  {"key":"high_quiz","title":"Điểm cao","category":"mastery","target":90},
+  {"key":"review_session","title":"Ôn tập chủ động","category":"mastery","target":1}
+]

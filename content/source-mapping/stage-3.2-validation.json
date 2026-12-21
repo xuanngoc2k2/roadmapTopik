@@ -1,0 +1,12 @@
+{
+  "validatedAt": "2026-12-11T13:00:50.986Z",
+  "lessonMappings": 142,
+  "listeningPlans": 142,
+  "registrySources": 6,
+  "duplicateMappingDays": [],
+  "invalidStatuses": [],
+  "verifiedSourceMappings": 0,
+  "coverageLessonCount": 142,
+  "backupRequiredPreserved": true,
+  "passed": true
+}

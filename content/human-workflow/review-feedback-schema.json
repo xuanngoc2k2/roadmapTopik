@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://topikway.local/schemas/review-feedback.json",
+  "title": "Human curriculum review feedback",
+  "type": "object",
+  "required": [
+    "issue_id",
+    "lesson_id",
+    "reviewer_id",
+    "reviewer_qualification",
+    "review_date",
+    "verdict",
+    "corrected_korean",
+    "corrected_vietnamese",
+    "explanation",
+    "evidence_reference",
+    "approval_status"
+  ],
+  "properties": {
+    "issue_id": {
+      "type": "string",
+      "pattern": "^ISSUE-[0-9]{4}$"
+    },
+    "lesson_id": {
+      "type": "string",
+      "pattern": "^topik2-day-[0-9]{1,3}$"
+    },
+    "reviewer_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reviewer_qualification": {
+      "type": "string",
+      "minLength": 3
+    },
+    "review_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "verdict": {
+      "enum": [
+        "ACCEPT",
+        "MODIFY",
+        "REJECT",
+        "NEEDS_MORE_EVIDENCE"
+      ]
+    },
+    "corrected_korean": {
+      "type": "string"
+    },
+    "corrected_vietnamese": {
+      "type": "string"
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 3
+    },
+    "evidence_reference": {
+      "type": "string"
+    },
+    "approval_status": {
+      "enum": [
+        "PENDING",
+        "APPROVED",
+        "REJECTED"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

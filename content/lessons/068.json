@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0",
+  "id": "topik2-day-68",
+  "day": 68,
+  "date": "2027-02-15",
+  "phase": 3,
+  "title": "Xã hội và hệ thống",
+  "subtitle": "Tập trung 사회와 제도",
+  "difficulty": "TOPIK 3-4 intermediate",
+  "sourceBasis": [
+    "TOPIK Recipe TOPIK II — cấu trúc câu hỏi và chiến thuật",
+    "Nội dung học thuật gốc được xây dựng riêng cho hành trình này"
+  ],
+  "review": false,
+  "vocabulary": [
+    {
+      "korean": "제도",
+      "vietnamese": "thể chế",
+      "example": "「제도」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「제도」 được dùng để mô tả tình huống liên quan đến thể chế.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "규정",
+      "vietnamese": "quy định",
+      "example": "「규정」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「규정」 được dùng để mô tả tình huống liên quan đến quy định.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "국민",
+      "vietnamese": "công dân",
+      "example": "「국민」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「국민」 được dùng để mô tả tình huống liên quan đến công dân.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "의무",
+      "vietnamese": "nghĩa vụ",
+      "example": "「의무」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「의무」 được dùng để mô tả tình huống liên quan đến nghĩa vụ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "권리",
+      "vietnamese": "quyền",
+      "example": "「권리」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「권리」 được dùng để mô tả tình huống liên quan đến quyền.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "복지",
+      "vietnamese": "phúc lợi",
+      "example": "「복지」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「복지」 được dùng để mô tả tình huống liên quan đến phúc lợi.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "지원하다",
+      "vietnamese": "hỗ trợ",
+      "example": "「지원하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「지원하다」 được dùng để mô tả tình huống liên quan đến hỗ trợ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "신청하다",
+      "vietnamese": "đăng ký",
+      "example": "「신청하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「신청하다」 được dùng để mô tả tình huống liên quan đến đăng ký.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "참여하다",
+      "vietnamese": "tham gia",
+      "example": "「참여하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「참여하다」 được dùng để mô tả tình huống liên quan đến tham gia.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "의견",
+      "vietnamese": "ý kiến",
+      "example": "「의견」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「의견」 được dùng để mô tả tình huống liên quan đến ý kiến.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "평등",
+      "vietnamese": "bình đẳng",
+      "example": "「평등」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「평등」 được dùng để mô tả tình huống liên quan đến bình đẳng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "안전",
+      "vietnamese": "an toàn",
+      "example": "「안전」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「안전」 được dùng để mô tả tình huống liên quan đến an toàn.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "공공",
+      "vietnamese": "công cộng",
+      "example": "「공공」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「공공」 được dùng để mô tả tình huống liên quan đến công cộng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "분쟁",
+      "vietnamese": "tranh chấp",
+      "example": "「분쟁」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「분쟁」 được dùng để mô tả tình huống liên quan đến tranh chấp.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "정책",
+      "vietnamese": "chính sách",
+      "example": "「정책」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「정책」 được dùng để mô tả tình huống liên quan đến chính sách.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "실시하다",
+      "vietnamese": "thực thi",
+      "example": "「실시하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「실시하다」 được dùng để mô tả tình huống liên quan đến thực thi.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "효과",
+      "vietnamese": "hiệu quả",
+      "example": "「효과」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「효과」 được dùng để mô tả tình huống liên quan đến hiệu quả.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "변화",
+      "vietnamese": "thay đổi",
+      "example": "「변화」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「변화」 được dùng để mô tả tình huống liên quan đến thay đổi.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "책임",
+      "vietnamese": "trách nhiệm",
+      "example": "「책임」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「책임」 được dùng để mô tả tình huống liên quan đến trách nhiệm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "사회",
+      "vietnamese": "xã hội",
+      "example": "「사회」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「사회」 được dùng để mô tả tình huống liên quan đến xã hội.",
+      "masteryTarget": 80,
+      "review": true
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "-(으)ㄹ 뿐만 아니라",
+      "vietnamese": "Không chỉ… mà còn…",
+      "example": "기록할 뿐만 아니라 매주 검토합니다.",
+      "exampleVietnamese": "Không chỉ ghi chép mà còn xem lại hàng tuần.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Xã hội và hệ thống”."
+    },
+    {
+      "pattern": "-아/어 보니",
+      "vietnamese": "Sau khi thử… nhận ra…",
+      "example": "실천해 보니 습관이 중요합니다.",
+      "exampleVietnamese": "Sau khi thử thực hiện, tôi nhận ra thói quen quan trọng.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Xã hội và hệ thống”."
+    },
+    {
+      "pattern": "-(으)ㄹ까 봐",
+      "vietnamese": "Lo rằng…",
+      "example": "늦을까 봐 일찍 출발했습니다.",
+      "exampleVietnamese": "Lo sợ sẽ muộn nên tôi khởi hành sớm.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Xã hội và hệ thống”."
+    }
+  ],
+  "reading": {
+    "passageKorean": "최근 조사에 따르면 일상적인 습관을 꾸준히 관리하면 생활의 만족도가 높아질 수 있습니다. 다만 사람의 환경과 목표는 서로 다르기 때문에 자신에게 맞는 방법을 선택해야 합니다. 자료를 비교하고 실천 효과를 점검하는 과정이 필요합니다. 이 과정에서는 한 가지 결과만 확인하지 않고 여러 가능성을 비교해야 하며, 작은 변화도 꾸준히 기록하는 것이 좋습니다.",
+    "passageVietnamese": "Nội dung gốc do chương trình biên soạn lại bằng ngôn ngữ học thuật thân thiện, nhằm rèn luyện chiến lược đọc hiểu TOPIK cấp trung cấp mà không sao chép tài liệu có bản quyền.",
+    "questions": [
+      {
+        "id": "r-68-1",
+        "prompt": "Ý chính của đoạn văn là gì?",
+        "options": [
+          "Chỉ nên dùng một phương pháp",
+          "Lập kế hoạch và điều chỉnh theo tình huống",
+          "Không cần so sánh dữ liệu",
+          "Tránh mọi thay đổi"
+        ],
+        "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+        "explanation": "Đoạn văn nhấn mạnh kế hoạch, thực hiện đều đặn và linh hoạt theo tình huống."
+      },
+      {
+        "id": "r-68-2",
+        "prompt": "Điều gì được xem là yếu tố quan trọng?",
+        "options": [
+          "Tìm lựa chọn tốt hơn",
+          "Tránh so sánh",
+          "Chỉ dựa vào may mắn",
+          "Không học hỏi"
+        ],
+        "correctAnswer": "Tìm lựa chọn tốt hơn",
+        "explanation": "So sánh kinh nghiệm và dữ liệu là một trong các biện pháp được đề cập."
+      }
+    ]
+  },
+  "listening": {
+    "transcriptKorean": "오늘의 주제는 사회와 제도입니다. 작은 습관을 만들고 매주 점검하면 목표를 실천하는 데 도움이 됩니다. 어려운 점이 있으면 같은 상황의 다른 경험을 참고하고 필요한 지원을 요청하세요.",
+    "transcriptVietnamese": "Chủ đề hôm nay là Xã hội và hệ thống. Việc tạo thói quen nhỏ và kiểm tra mỗi tuần giúp thực hiện mục tiêu dễ hơn. Nếu gặp khó khăn, hãy tham khảo kinh nghiệm trong tình huống tương tự và yêu cầu hỗ trợ cần thiết.",
+    "audioUrl": "",
+    "questions": [
+      {
+        "id": "l-68-1",
+        "prompt": "Người nói khuyên điều gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Bản transcript đề xuất thói quen nhỏ và kiểm tra mỗi tuần."
+      }
+    ],
+    "audioStatus": "Missing working licensed audio source"
+  },
+  "writing": {
+    "question": 51,
+    "type": "personal",
+    "prompt": "Viết một đoạn khoảng 100–200 chữ giới thiệu trải nghiệm của bạn liên quan đến Xã hội và hệ thống.",
+    "rubric": [
+      "Phù hợp chủ đề",
+      "Câu liên kết rõ",
+      "Dùng ít nhất 3 cấu trúc đã học",
+      "Không lặp ý",
+      "Khoảng 100–200 chữ"
+    ]
+  },
+  "practice": [
+    {
+      "id": "q-68-1",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-(으)ㄹ 뿐만 아니라",
+        "-는 김에",
+        "-(으)면서",
+        "-(으)려면"
+      ],
+      "correctAnswer": "-(으)ㄹ 뿐만 아니라",
+      "explanation": "Cấu trúc -(으)ㄹ 뿐만 아니라 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-68-2",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-아/어 보니",
+        "-(으)ㄹ수록",
+        "-고 나서",
+        "-는 바람에"
+      ],
+      "correctAnswer": "-아/어 보니",
+      "explanation": "Cấu trúc -아/어 보니 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-68-3",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-68-4",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-68-5",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-68-6",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-68-7",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “지원하다”?",
+      "options": [
+        "hỗ trợ",
+        "an toàn",
+        "thực thi",
+        "xã hội"
+      ],
+      "correctAnswer": "hỗ trợ",
+      "explanation": "“지원하다” có nghĩa là hỗ trợ."
+    },
+    {
+      "id": "q-68-8",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “신청하다”?",
+      "options": [
+        "đăng ký",
+        "công cộng",
+        "hiệu quả",
+        "thể chế"
+      ],
+      "correctAnswer": "đăng ký",
+      "explanation": "“신청하다” có nghĩa là đăng ký."
+    }
+  ],
+  "assessment": {
+    "passingCriteria": {
+      "vocabulary": 80,
+      "grammar": 80,
+      "reading": 70,
+      "listening": 70,
+      "writing": "submittedAndRubricPasses",
+      "practice": 80,
+      "finalQuiz": 80
+    },
+    "dailyQuiz": [
+      {
+        "id": "quiz-68-q-68-6",
+        "skill": "listening",
+        "prompt": "Nội dung nghe đề xuất làm gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+      },
+      {
+        "id": "quiz-68-q-68-7",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “지원하다”?",
+        "options": [
+          "hỗ trợ",
+          "an toàn",
+          "thực thi",
+          "xã hội"
+        ],
+        "correctAnswer": "hỗ trợ",
+        "explanation": "“지원하다” có nghĩa là hỗ trợ."
+      },
+      {
+        "id": "quiz-68-q-68-8",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “신청하다”?",
+        "options": [
+          "đăng ký",
+          "công cộng",
+          "hiệu quả",
+          "thể chế"
+        ],
+        "correctAnswer": "đăng ký",
+        "explanation": "“신청하다” có nghĩa là đăng ký."
+      }
+    ]
+  },
+  "sourceStatus": "Cannot verify source — external textbook verification pending",
+  "nativeSpeakerReview": "Not performed"
+}

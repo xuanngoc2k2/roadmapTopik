@@ -1,0 +1,18 @@
+{
+  "totalLessonsChecked": 142,
+  "curriculumCoverage": {
+    "complete": 142,
+    "partial": 0,
+    "none": 0
+  },
+  "missingSectionMappings": [],
+  "databaseSeedAssessment": {
+    "completeLessons": 0,
+    "partialLessons": 142,
+    "noAssessmentLessons": 0,
+    "evidence": "Migration 001 seeds exercise shells for all skills and only one quiz question shell; the live migration does not seed reading/listening/grammar/practice question sets across 142 lessons.",
+    "status": "PARTIAL_NOT_COMPLETE"
+  },
+  "frozenCurriculumModified": false,
+  "status": "PASS_STRUCTURE_ONLY"
+}

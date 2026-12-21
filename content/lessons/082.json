@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0",
+  "id": "topik2-day-82",
+  "day": 82,
+  "date": "2027-03-01",
+  "phase": 4,
+  "title": "Du lịch và giao thông",
+  "subtitle": "Tập trung 여행과 교통",
+  "difficulty": "TOPIK 3-4 intermediate",
+  "sourceBasis": [
+    "TOPIK Recipe TOPIK II — cấu trúc câu hỏi và chiến thuật",
+    "Nội dung học thuật gốc được xây dựng riêng cho hành trình này"
+  ],
+  "review": false,
+  "vocabulary": [
+    {
+      "korean": "숙소",
+      "vietnamese": "chỗ ở",
+      "example": "「숙소」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「숙소」 được dùng để mô tả tình huống liên quan đến chỗ ở.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "항공편",
+      "vietnamese": "chuyến bay",
+      "example": "「항공편」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「항공편」 được dùng để mô tả tình huống liên quan đến chuyến bay.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "교통",
+      "vietnamese": "giao thông",
+      "example": "「교통」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「교통」 được dùng để mô tả tình huống liên quan đến giao thông.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "노선",
+      "vietnamese": "tuyến",
+      "example": "「노선」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「노선」 được dùng để mô tả tình huống liên quan đến tuyến.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "환승하다",
+      "vietnamese": "đổi chuyến",
+      "example": "「환승하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「환승하다」 được dùng để mô tả tình huống liên quan đến đổi chuyến.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "출발하다",
+      "vietnamese": "khởi hành",
+      "example": "「출발하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「출발하다」 được dùng để mô tả tình huống liên quan đến khởi hành.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "도착하다",
+      "vietnamese": "đến",
+      "example": "「도착하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「도착하다」 được dùng để mô tả tình huống liên quan đến đến.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "분실하다",
+      "vietnamese": "làm mất",
+      "example": "「분실하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「분실하다」 được dùng để mô tả tình huống liên quan đến làm mất.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "안내하다",
+      "vietnamese": "hướng dẫn",
+      "example": "「안내하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「안내하다」 được dùng để mô tả tình huống liên quan đến hướng dẫn.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "표지판",
+      "vietnamese": "biển báo",
+      "example": "「표지판」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「표지판」 được dùng để mô tả tình huống liên quan đến biển báo.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "소지품",
+      "vietnamese": "hành lý",
+      "example": "「소지품」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「소지품」 được dùng để mô tả tình huống liên quan đến hành lý.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "예정하다",
+      "vietnamese": "dự kiến",
+      "example": "「예정하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「예정하다」 được dùng để mô tả tình huống liên quan đến dự kiến.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "취소하다",
+      "vietnamese": "hủy",
+      "example": "「취소하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「취소하다」 được dùng để mô tả tình huống liên quan đến hủy.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "이용하다",
+      "vietnamese": "sử dụng",
+      "example": "「이용하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「이용하다」 được dùng để mô tả tình huống liên quan đến sử dụng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "경로",
+      "vietnamese": "tuyến đường",
+      "example": "「경로」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「경로」 được dùng để mô tả tình huống liên quan đến tuyến đường.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "준비물",
+      "vietnamese": "vật dụng",
+      "example": "「준비물」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「준비물」 được dùng để mô tả tình huống liên quan đến vật dụng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "현지",
+      "vietnamese": "địa phương",
+      "example": "「현지」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「현지」 được dùng để mô tả tình huống liên quan đến địa phương.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "여행",
+      "vietnamese": "du lịch",
+      "example": "「여행」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「여행」 được dùng để mô tả tình huống liên quan đến du lịch.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "예약하다",
+      "vietnamese": "đặt trước",
+      "example": "「예약하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「예약하다」 được dùng để mô tả tình huống liên quan đến đặt trước.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "관광하다",
+      "vietnamese": "tham quan",
+      "example": "「관광하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「관광하다」 được dùng để mô tả tình huống liên quan đến tham quan.",
+      "masteryTarget": 80,
+      "review": true
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "-고 말다",
+      "vietnamese": "Cuối cùng đã… (ngoài ý muốn)",
+      "example": "소식을 늦게 알고 말았습니다.",
+      "exampleVietnamese": "Cuối cùng tôi biết tin hơi muộn.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Du lịch và giao thông”."
+    },
+    {
+      "pattern": "-(으)ㄹ지라도",
+      "vietnamese": "Cho dù… vẫn…",
+      "example": "힘들지라도 꾸준히 참여하겠습니다.",
+      "exampleVietnamese": "Cho dù khó, tôi vẫn tham gia đều đặn.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Du lịch và giao thông”."
+    },
+    {
+      "pattern": "-는 한",
+      "vietnamese": "Miễn là… / với điều kiện…",
+      "example": "노력하는 한 포기하지 않습니다.",
+      "exampleVietnamese": "Miễn là nỗ lực thì tôi không bỏ cuộc.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Du lịch và giao thông”."
+    }
+  ],
+  "reading": {
+    "passageKorean": "여러 분야의 전문가들은 꾸준한 계획과 점검이 장기적인 변화를 만든다고 말합니다. 한 번의 노력을 실행한 뒤 멈추는 것보다 작은 목표를 반복하고 결과를 기록하는 방식이 효과적입니다. 이때 개인의 상황에 맞는 기준을 세워야 합니다. 따라서 성과를 판단할 때는 장단점을 함께 살피고 다음 계획을 현실적으로 조정하는 태도가 필요합니다.",
+    "passageVietnamese": "Nội dung gốc do chương trình biên soạn lại bằng ngôn ngữ học thuật thân thiện, nhằm rèn luyện chiến lược đọc hiểu TOPIK cấp trung cấp mà không sao chép tài liệu có bản quyền.",
+    "questions": [
+      {
+        "id": "r-82-1",
+        "prompt": "Ý chính của đoạn văn là gì?",
+        "options": [
+          "Chỉ nên dùng một phương pháp",
+          "Lập kế hoạch và điều chỉnh theo tình huống",
+          "Không cần so sánh dữ liệu",
+          "Tránh mọi thay đổi"
+        ],
+        "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+        "explanation": "Đoạn văn nhấn mạnh kế hoạch, thực hiện đều đặn và linh hoạt theo tình huống."
+      },
+      {
+        "id": "r-82-2",
+        "prompt": "Điều gì được xem là yếu tố quan trọng?",
+        "options": [
+          "Tìm lựa chọn tốt hơn",
+          "Tránh so sánh",
+          "Chỉ dựa vào may mắn",
+          "Không học hỏi"
+        ],
+        "correctAnswer": "Tìm lựa chọn tốt hơn",
+        "explanation": "So sánh kinh nghiệm và dữ liệu là một trong các biện pháp được đề cập."
+      }
+    ]
+  },
+  "listening": {
+    "transcriptKorean": "오늘의 주제는 여행과 교통입니다. 작은 습관을 만들고 매주 점검하면 목표를 실천하는 데 도움이 됩니다. 어려운 점이 있으면 같은 상황의 다른 경험을 참고하고 필요한 지원을 요청하세요.",
+    "transcriptVietnamese": "Chủ đề hôm nay là Du lịch và giao thông. Việc tạo thói quen nhỏ và kiểm tra mỗi tuần giúp thực hiện mục tiêu dễ hơn. Nếu gặp khó khăn, hãy tham khảo kinh nghiệm trong tình huống tương tự và yêu cầu hỗ trợ cần thiết.",
+    "audioUrl": "",
+    "questions": [
+      {
+        "id": "l-82-1",
+        "prompt": "Người nói khuyên điều gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Bản transcript đề xuất thói quen nhỏ và kiểm tra mỗi tuần."
+      }
+    ],
+    "audioStatus": "Missing working licensed audio source"
+  },
+  "writing": {
+    "question": 53,
+    "type": "data_description",
+    "prompt": "Viết khoảng 200–300 chữ phân tích hoặc giải thích chủ đề Du lịch và giao thông bằng tiếng Hàn.",
+    "rubric": [
+      "Trả lời đúng chủ đề",
+      "Sử dụng dữ liệu/so sánh hợp lý",
+      "Cấu trúc 3 phần",
+      "Ngữ pháp chính xác",
+      "Khoảng 200–300 chữ"
+    ]
+  },
+  "practice": [
+    {
+      "id": "q-82-1",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-고 말다",
+        "-는 대신에",
+        "-고 말다",
+        "-는 김에"
+      ],
+      "correctAnswer": "-고 말다",
+      "explanation": "Cấu trúc -고 말다 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-82-2",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-(으)ㄹ지라도",
+        "-(으)ㄹ 뿐만 아니라",
+        "-(으)ㄹ지라도",
+        "-(으)ㄹ수록"
+      ],
+      "correctAnswer": "-(으)ㄹ지라도",
+      "explanation": "Cấu trúc -(으)ㄹ지라도 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-82-3",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-82-4",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-82-5",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-82-6",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-82-7",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “도착하다”?",
+      "options": [
+        "đến",
+        "dự kiến",
+        "vật dụng",
+        "tham quan"
+      ],
+      "correctAnswer": "đến",
+      "explanation": "“도착하다” có nghĩa là đến."
+    },
+    {
+      "id": "q-82-8",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “분실하다”?",
+      "options": [
+        "làm mất",
+        "hủy",
+        "địa phương",
+        "chỗ ở"
+      ],
+      "correctAnswer": "làm mất",
+      "explanation": "“분실하다” có nghĩa là làm mất."
+    }
+  ],
+  "assessment": {
+    "passingCriteria": {
+      "vocabulary": 80,
+      "grammar": 80,
+      "reading": 70,
+      "listening": 70,
+      "writing": "submittedAndRubricPasses",
+      "practice": 80,
+      "finalQuiz": 80
+    },
+    "dailyQuiz": [
+      {
+        "id": "quiz-82-q-82-6",
+        "skill": "listening",
+        "prompt": "Nội dung nghe đề xuất làm gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+      },
+      {
+        "id": "quiz-82-q-82-7",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “도착하다”?",
+        "options": [
+          "đến",
+          "dự kiến",
+          "vật dụng",
+          "tham quan"
+        ],
+        "correctAnswer": "đến",
+        "explanation": "“도착하다” có nghĩa là đến."
+      },
+      {
+        "id": "quiz-82-q-82-8",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “분실하다”?",
+        "options": [
+          "làm mất",
+          "hủy",
+          "địa phương",
+          "chỗ ở"
+        ],
+        "correctAnswer": "làm mất",
+        "explanation": "“분실하다” có nghĩa là làm mất."
+      }
+    ]
+  },
+  "sourceStatus": "Cannot verify source — external textbook verification pending",
+  "nativeSpeakerReview": "Not performed"
+}

@@ -1,0 +1,12 @@
+{
+  "keyboardNavigation": "NOT_TESTED",
+  "focusStates": "PARTIAL_STATIC",
+  "formLabels": "PARTIAL_STATIC",
+  "contrast": "NOT_TESTED",
+  "touchTargets": "NOT_TESTED",
+  "reducedMotion": "NOT_IMPLEMENTED",
+  "loadingStates": "PARTIAL",
+  "audioUnavailableLabel": "PASS",
+  "aiGeneratedLabel": "PASS",
+  "dataSourceLabel": "PARTIAL"
+}

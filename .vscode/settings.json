@@ -1,0 +1,46 @@
+{
+  "chat.tools.terminal.autoApprove": {
+    "npm init": true,
+    "npm install": true,
+    "command": true,
+    "/^cd '/Users/xuanngoc/Desktop/roadmapTopik' && python3 - <<'PY'\ntry:\n import fitz\n print\\('pymupdf', fitz\\.__doc__\\[:20\\]\\)\nexcept Exception as e:\n print\\(type\\(e\\)\\.__name__, str\\(e\\)\\)\nPY$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^cd '/Users/xuanngoc/Desktop/roadmapTopik' && python3 - <<'PY'\nimport fitz, glob, os, json\npdf=glob\\.glob\\('recipe/\\*\\.pdf'\\)\\[0\\]\ndoc=fitz\\.open\\(pdf\\)\nprint\\(json\\.dumps\\(\\{'file':pdf,'pages':doc\\.page_count,'metadata':doc\\.metadata,'toc_items':len\\(doc\\.get_toc\\(\\)\\),'toc':doc\\.get_toc\\(\\)\\[:30\\]\\}, ensure_ascii=False, indent=2\\)\\)\ntext='\\\\n'\\.join\\(page\\.get_text\\(\\) for page in doc\\)\nopen\\('recipe/topik-recipe-extracted\\.txt','w',encoding='utf-8'\\)\\.write\\(text\\)\nprint\\('extracted_chars',len\\(text\\),'korean_chars',sum\\('\\\\uac00'<=c<= '\\\\ud7a3' for c in text\\)\\)\nPY$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^cd '/Users/xuanngoc/Desktop/roadmapTopik' && node scripts/generate-curriculum\\.mjs$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^cd '/Users/xuanngoc/Desktop/roadmapTopik' && node scripts/generate-curriculum\\.mjs && npm run curriculum:validate$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^cd '/Users/xuanngoc/Desktop/roadmapTopik' && python3 - <<'PY'\nimport json,glob\np=glob\\.glob\\('content/lessons/\\*\\.json'\\)\\[0\\]\nx=json\\.load\\(open\\(p\\)\\)\nprint\\(len\\(x\\['reading'\\]\\['passageKorean'\\]\\),len\\(x\\['reading'\\]\\['passageKorean'\\]\\)\\)\nprint\\(x\\['reading'\\]\\['passageKorean'\\]\\)\nPY$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "mkdir": true,
+    "tar": true,
+    "/^cd '/Users/xuanngoc/Desktop/roadmapTopik' && python3 - <<'PY'\nimport json,collections\np=json\\.load\\(open\\('content/academic-review/correction-proposals\\.json'\\)\\)\nprint\\(len\\(p\\)\\)\nprint\\(collections\\.Counter\\(x\\['section'\\] for x in p\\)\\)\nprint\\(collections\\.Counter\\(\\(x\\['section'\\],x\\['originalContent'\\]\\) for x in p\\)\\.most_common\\(20\\)\\)\nPY$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^cd '/Users/xuanngoc/Desktop/roadmapTopik' && python3 - <<'PY'\nimport json\nx=json\\.load\\(open\\('content/issue-triage/deduplicated-issues\\.json'\\)\\)\nprint\\(len\\(x\\)\\)\nfor g in x:\n print\\(g\\['issueId'\\],g\\['key'\\],g\\['category'\\],g\\['severity'\\],len\\(g\\['lessonIds'\\]\\),g\\['section'\\]\\)\nPY$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^node scripts/audit-stage-4\\.1\\.mjs && npm run build$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "true": true,
+    "/^node -e \"require\\('fs'\\)\\.readFileSync\\('\\.env\\.local','utf8'\\)\\.split\\(/\\\\r\\?\\\\n/\\)\\.forEach\\(l=>\\{const m=l\\.match\\(/\\^\\(\\[A-Za-z_\\]\\[A-Za-z0-9_\\]\\*\\)=/\\);if\\(m\\) console\\.log\\(m\\[1\\]\\+'=SET'\\)\\}\\)\" && npm run dev$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "schemaVersion": "1.0",
+  "id": "topik2-day-114",
+  "day": 114,
+  "date": "2027-04-02",
+  "phase": 5,
+  "title": "Văn hóa và nghệ thuật",
+  "subtitle": "Tập trung 문화와 예술",
+  "difficulty": "TOPIK 3-4 intermediate",
+  "sourceBasis": [
+    "TOPIK Recipe TOPIK II — cấu trúc câu hỏi và chiến thuật",
+    "Nội dung học thuật gốc được xây dựng riêng cho hành trình này"
+  ],
+  "review": false,
+  "vocabulary": [
+    {
+      "korean": "공유하다",
+      "vietnamese": "chia sẻ",
+      "example": "「공유하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「공유하다」 được dùng để mô tả tình huống liên quan đến chia sẻ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "문화",
+      "vietnamese": "văn hóa",
+      "example": "「문화」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「문화」 được dùng để mô tả tình huống liên quan đến văn hóa.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "전통",
+      "vietnamese": "truyền thống",
+      "example": "「전통」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「전통」 được dùng để mô tả tình huống liên quan đến truyền thống.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "예술",
+      "vietnamese": "nghệ thuật",
+      "example": "「예술」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「예술」 được dùng để mô tả tình huống liên quan đến nghệ thuật.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "공연",
+      "vietnamese": "buổi biểu diễn",
+      "example": "「공연」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「공연」 được dùng để mô tả tình huống liên quan đến buổi biểu diễn.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "전시",
+      "vietnamese": "triển lãm",
+      "example": "「전시」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「전시」 được dùng để mô tả tình huống liên quan đến triển lãm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "작품",
+      "vietnamese": "tác phẩm",
+      "example": "「작품」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「작품」 được dùng để mô tả tình huống liên quan đến tác phẩm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "관객",
+      "vietnamese": "khán giả",
+      "example": "「관객」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「관객」 được dùng để mô tả tình huống liên quan đến khán giả.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "감상하다",
+      "vietnamese": "cảm thụ",
+      "example": "「감상하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「감상하다」 được dùng để mô tả tình huống liên quan đến cảm thụ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "체험하다",
+      "vietnamese": "trải nghiệm",
+      "example": "「체험하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「체험하다」 được dùng để mô tả tình huống liên quan đến trải nghiệm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "축제",
+      "vietnamese": "lễ hội",
+      "example": "「축제」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「축제」 được dùng để mô tả tình huống liên quan đến lễ hội.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "기념하다",
+      "vietnamese": "kỷ niệm",
+      "example": "「기념하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「기념하다」 được dùng để mô tả tình huống liên quan đến kỷ niệm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "대표하다",
+      "vietnamese": "đại diện",
+      "example": "「대표하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「대표하다」 được dùng để mô tả tình huống liên quan đến đại diện.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "유적",
+      "vietnamese": "di tích",
+      "example": "「유적」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「유적」 được dùng để mô tả tình huống liên quan đến di tích.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "보존하다",
+      "vietnamese": "bảo tồn",
+      "example": "「보존하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「보존하다」 được dùng để mô tả tình huống liên quan đến bảo tồn.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "인상",
+      "vietnamese": "ấn tượng",
+      "example": "「인상」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「인상」 được dùng để mô tả tình huống liên quan đến ấn tượng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "비교하다",
+      "vietnamese": "so sánh",
+      "example": "「비교하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「비교하다」 được dùng để mô tả tình huống liên quan đến so sánh.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "참여하다",
+      "vietnamese": "tham gia",
+      "example": "「참여하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「참여하다」 được dùng để mô tả tình huống liên quan đến tham gia.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "창작하다",
+      "vietnamese": "sáng tạo",
+      "example": "「창작하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「창작하다」 được dùng để mô tả tình huống liên quan đến sáng tạo.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "특징",
+      "vietnamese": "đặc điểm",
+      "example": "「특징」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「특징」 được dùng để mô tả tình huống liên quan đến đặc điểm.",
+      "masteryTarget": 80,
+      "review": true
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "-는 바람에",
+      "vietnamese": "Vì… (kết quả ngoài ý muốn)",
+      "example": "비가 오는 바람에 행사를 취소했습니다.",
+      "exampleVietnamese": "Do trời mưa nên buộc phải hủy sự kiện.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Văn hóa và nghệ thuật”."
+    },
+    {
+      "pattern": "-았/었더라면",
+      "vietnamese": "Nếu đã… thì đã…",
+      "example": "미리 준비했더라면 더 좋았을 것입니다.",
+      "exampleVietnamese": "Nếu đã chuẩn bị sớm thì đã tốt hơn.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Văn hóa và nghệ thuật”."
+    },
+    {
+      "pattern": "-는다면",
+      "vietnamese": "Nếu… thì…",
+      "example": "참여한다면 규칙을 먼저 확인하세요.",
+      "exampleVietnamese": "Nếu tham gia, hãy kiểm tra quy tắc trước.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Văn hóa và nghệ thuật”."
+    },
+    {
+      "pattern": "-는 대신에",
+      "vietnamese": "Thay vì… / đổi lại…",
+      "example": "여행 대신 지역 행사를 선택했습니다.",
+      "exampleVietnamese": "Thay vì đi du lịch, tôi chọn sự kiện địa phương.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Văn hóa và nghệ thuật”."
+    }
+  ],
+  "reading": {
+    "passageKorean": "사회적 환경이 빠르게 변화하면서 정보와 경험을 바르게 활용하는 능력이 중요해졌습니다. 전문가들은 계획을 세우고 대안을 비교한 다음 결과에 따라 선택을 조정할 것을 권합니다. 특히 검증된 자료를 바탕으로 판단해야 합니다. 단순히 속보나 단편적인 의견에 의존하기보다 출처와 근거를 확인하고 장기적인 효과까지 고려하는 자세가 필요합니다.",
+    "passageVietnamese": "Nội dung gốc do chương trình biên soạn lại bằng ngôn ngữ học thuật thân thiện, nhằm rèn luyện chiến lược đọc hiểu TOPIK cấp trung cấp mà không sao chép tài liệu có bản quyền.",
+    "questions": [
+      {
+        "id": "r-114-1",
+        "prompt": "Ý chính của đoạn văn là gì?",
+        "options": [
+          "Chỉ nên dùng một phương pháp",
+          "Lập kế hoạch và điều chỉnh theo tình huống",
+          "Không cần so sánh dữ liệu",
+          "Tránh mọi thay đổi"
+        ],
+        "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+        "explanation": "Đoạn văn nhấn mạnh kế hoạch, thực hiện đều đặn và linh hoạt theo tình huống."
+      },
+      {
+        "id": "r-114-2",
+        "prompt": "Điều gì được xem là yếu tố quan trọng?",
+        "options": [
+          "Tìm lựa chọn tốt hơn",
+          "Tránh so sánh",
+          "Chỉ dựa vào may mắn",
+          "Không học hỏi"
+        ],
+        "correctAnswer": "Tìm lựa chọn tốt hơn",
+        "explanation": "So sánh kinh nghiệm và dữ liệu là một trong các biện pháp được đề cập."
+      }
+    ]
+  },
+  "listening": {
+    "transcriptKorean": "오늘의 주제는 문화와 예술입니다. 작은 습관을 만들고 매주 점검하면 목표를 실천하는 데 도움이 됩니다. 어려운 점이 있으면 같은 상황의 다른 경험을 참고하고 필요한 지원을 요청하세요.",
+    "transcriptVietnamese": "Chủ đề hôm nay là Văn hóa và nghệ thuật. Việc tạo thói quen nhỏ và kiểm tra mỗi tuần giúp thực hiện mục tiêu dễ hơn. Nếu gặp khó khăn, hãy tham khảo kinh nghiệm trong tình huống tương tự và yêu cầu hỗ trợ cần thiết.",
+    "audioUrl": "",
+    "questions": [
+      {
+        "id": "l-114-1",
+        "prompt": "Người nói khuyên điều gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Bản transcript đề xuất thói quen nhỏ và kiểm tra mỗi tuần."
+      }
+    ],
+    "audioStatus": "Missing working licensed audio source"
+  },
+  "writing": {
+    "question": 53,
+    "type": "data_description",
+    "prompt": "Viết khoảng 200–300 chữ phân tích hoặc giải thích chủ đề Văn hóa và nghệ thuật bằng tiếng Hàn.",
+    "rubric": [
+      "Trả lời đúng chủ đề",
+      "Sử dụng dữ liệu/so sánh hợp lý",
+      "Cấu trúc 3 phần",
+      "Ngữ pháp chính xác",
+      "Khoảng 200–300 chữ"
+    ]
+  },
+  "practice": [
+    {
+      "id": "q-114-1",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-는 바람에",
+        "-을 따름이다",
+        "-기 위해서",
+        "-더니"
+      ],
+      "correctAnswer": "-는 바람에",
+      "explanation": "Cấu trúc -는 바람에 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-114-2",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-았/었더라면",
+        "-(으)므로",
+        "-는 데",
+        "-게 되다"
+      ],
+      "correctAnswer": "-았/었더라면",
+      "explanation": "Cấu trúc -았/었더라면 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-114-3",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-114-4",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-114-5",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-114-6",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-114-7",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “작품”?",
+      "options": [
+        "tác phẩm",
+        "kỷ niệm",
+        "ấn tượng",
+        "đặc điểm"
+      ],
+      "correctAnswer": "tác phẩm",
+      "explanation": "“작품” có nghĩa là tác phẩm."
+    },
+    {
+      "id": "q-114-8",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “관객”?",
+      "options": [
+        "khán giả",
+        "đại diện",
+        "so sánh",
+        "chia sẻ"
+      ],
+      "correctAnswer": "khán giả",
+      "explanation": "“관객” có nghĩa là khán giả."
+    }
+  ],
+  "assessment": {
+    "passingCriteria": {
+      "vocabulary": 80,
+      "grammar": 80,
+      "reading": 70,
+      "listening": 70,
+      "writing": "submittedAndRubricPasses",
+      "practice": 80,
+      "finalQuiz": 80
+    },
+    "dailyQuiz": [
+      {
+        "id": "quiz-114-q-114-6",
+        "skill": "listening",
+        "prompt": "Nội dung nghe đề xuất làm gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+      },
+      {
+        "id": "quiz-114-q-114-7",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “작품”?",
+        "options": [
+          "tác phẩm",
+          "kỷ niệm",
+          "ấn tượng",
+          "đặc điểm"
+        ],
+        "correctAnswer": "tác phẩm",
+        "explanation": "“작품” có nghĩa là tác phẩm."
+      },
+      {
+        "id": "quiz-114-q-114-8",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “관객”?",
+        "options": [
+          "khán giả",
+          "đại diện",
+          "so sánh",
+          "chia sẻ"
+        ],
+        "correctAnswer": "khán giả",
+        "explanation": "“관객” có nghĩa là khán giả."
+      }
+    ]
+  },
+  "sourceStatus": "Cannot verify source — external textbook verification pending",
+  "nativeSpeakerReview": "Not performed"
+}

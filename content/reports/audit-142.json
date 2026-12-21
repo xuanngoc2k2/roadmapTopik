@@ -1,0 +1,2723 @@
+{
+  "summary": {
+    "auditedAt": "2026-12-11T12:55:53.328Z",
+    "lessonCount": 142,
+    "fixedCorrectionsApplied": true,
+    "verificationPolicy": "Generated content is not native-speaker reviewed and is not based on verbatim protected source passages.",
+    "primarySource": "TOPIK Recipe TOPIK II PDF (289 pages) — structural reference only",
+    "supplementarySource": "Sejong 3A/3B/4A/4B — unavailable in workspace",
+    "officialTopikSource": "Official TOPIK past papers — unavailable in workspace",
+    "duplicateIds": [],
+    "archiveMatches": true,
+    "statusCounts": {
+      "Needs correction": 142
+    },
+    "missingAudioCount": 142,
+    "unresolvedIssues": [
+      "Native-speaker Korean and Vietnamese review is required.",
+      "Sejong 3A/3B/4A/4B documents must be supplied for source-level verification.",
+      "Official TOPIK past papers must be supplied for authentic format and key verification.",
+      "Listening audio requires licensed or original working recordings."
+    ]
+  },
+  "auditRows": [
+    {
+      "day": 1,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 2,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 3,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 4,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 5,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 6,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 7,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 8,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 9,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 10,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 11,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 12,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 13,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 14,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 15,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 16,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 17,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 18,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 19,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 20,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 21,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 22,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 23,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 24,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 25,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 26,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 27,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 28,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 29,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 30,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 31,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 32,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 33,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 34,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 35,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 36,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 37,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 38,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 39,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 40,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 41,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 42,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 43,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 44,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 45,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 46,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 47,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 48,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 49,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 50,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 51,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 52,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 53,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 54,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 55,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 56,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 57,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 58,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 59,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 60,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 61,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 62,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 63,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 64,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 65,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 66,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 67,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 68,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 69,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 70,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 71,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 72,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 73,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 74,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 75,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 76,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 77,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 78,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 79,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 80,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 81,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 82,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 83,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 84,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 85,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 86,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 87,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 88,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 89,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 90,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 91,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 92,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 93,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 94,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 95,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 96,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 97,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 98,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 99,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 100,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 101,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 102,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 103,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 104,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 105,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 106,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 107,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 108,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 109,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 110,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 111,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 112,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 113,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 114,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 115,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 116,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 117,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 118,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 119,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 120,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 121,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 122,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 123,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 124,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 125,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 126,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 127,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 128,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 129,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 130,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 131,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 132,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 133,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 134,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 135,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 136,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 137,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 138,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 139,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 140,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 141,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    },
+    {
+      "day": 142,
+      "contentCompleteness": "Missing content",
+      "vocabularyQuality": "Cannot verify source",
+      "grammarQuality": "Cannot verify source",
+      "readingQuality": "Cannot verify source",
+      "listeningQuality": "Missing content",
+      "writingQuality": "Cannot verify source",
+      "exerciseQuality": "Cannot verify source",
+      "issues": [
+        "missing working listening audio source"
+      ],
+      "requiredCorrections": [
+        "missing working listening audio source"
+      ],
+      "verificationStatus": "Needs correction",
+      "sourceStatus": "Cannot verify source — external textbook verification pending",
+      "nativeSpeakerReview": "Not performed"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "AI_GENERATED_EXERCISE_V1",
+  "requiredFields": ["prompt", "options", "correctAnswer", "explanation"],
+  "optionsCount": 4,
+  "answerKeyRule": "correctAnswer must exist in options",
+  "labelsRequired": ["AI_GENERATED"],
+  "officialTOPIKClaim": false,
+  "frozenCurriculumMutation": false,
+  "liveGeneratedExercisesTested": false,
+  "mockValidationStatus": "TESTED"
+}

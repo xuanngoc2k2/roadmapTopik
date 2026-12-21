@@ -1,0 +1,90 @@
+{
+  "validatedAt": "2026-12-11T16:55:08.023Z",
+  "levelTests": [
+    {
+      "xp": 0,
+      "level": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "xp": 199,
+      "level": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "xp": 200,
+      "level": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "xp": 499,
+      "level": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "xp": 500,
+      "level": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "xp": 5500,
+      "level": 10,
+      "actual": 10,
+      "passed": true
+    }
+  ],
+  "streakResults": [
+    {
+      "name": "first day",
+      "current": 1,
+      "longest": 1,
+      "counted": true,
+      "passed": true
+    },
+    {
+      "name": "consecutive",
+      "current": 3,
+      "longest": 3,
+      "counted": true,
+      "passed": true
+    },
+    {
+      "name": "same day duplicate",
+      "current": 3,
+      "longest": 5,
+      "counted": false,
+      "passed": true
+    },
+    {
+      "name": "missed day",
+      "current": 1,
+      "longest": 6,
+      "counted": true,
+      "passed": true
+    }
+  ],
+  "achievementCount": 13,
+  "duplicateXpPolicy": "Unique (user_id, idempotency_key) in gamification events and XP transactions",
+  "invalidClientXpAccepted": false,
+  "migrationChecks": {
+    "xpTransactions": true,
+    "gamificationEvents": true,
+    "dailyGoals": true,
+    "rls": true,
+    "uniqueEvent": true,
+    "directWritesRevoked": true,
+    "rpcRestricted": true
+  },
+  "liveSupabaseTests": "BLOCKED_MISSING_CREDENTIALS",
+  "localTestsStatus": "PASSED",
+  "curriculumFrozen": "curriculum-freeze-20261211-v1",
+  "curriculumChecksumsMatch": true,
+  "curriculumModified": false,
+  "xpRewardCount": 9,
+  "passed": true
+}

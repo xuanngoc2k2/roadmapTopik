@@ -1,0 +1,8 @@
+{
+  "productionBuild": "PASS",
+  "bundleAudit": "NOT_TESTED",
+  "learningPathLoad": "NOT_TESTED_BROWSER",
+  "mobileTabletDesktop": "NOT_TESTED_BROWSER",
+  "consoleErrors": "NOT_TESTED_BROWSER",
+  "largeCurriculumRender": "STATIC_LOAD_VALIDATED"
+}

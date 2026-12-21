@@ -1,0 +1,43 @@
+{
+  "stage": "4.12",
+  "projectRef": "pzloihvuvqkbwnclkhlz",
+  "projectName": "topik-ii-staging",
+  "organizationName": "topik-ii-platform",
+  "organizationRef": "vjjqzqhxvkobghyivytx",
+  "finalDecision": "SEPARATE_STAGING_PROJECT_REQUIRED",
+  "ownerConfirmation": {
+    "received": false,
+    "stagingPurposeConfirmed": false,
+    "noRealUserDataConfirmed": false,
+    "noProductionTrafficConfirmed": false
+  },
+  "cliClassification": {
+    "cliVersion": "3.6.0",
+    "reportedEnvironment": "production",
+    "formalProjectEnvironmentFieldFound": false,
+    "classificationBypassed": false
+  },
+  "deployment": {
+    "remoteSqlExecuted": false,
+    "migrationDeploymentExecuted": false,
+    "databaseResetExecuted": false,
+    "migrationRepairUsed": false,
+    "currentProjectModified": false,
+    "credentialsExposed": false,
+    "frozenCurriculumModified": false
+  },
+  "package": {
+    "correctedBaseline": "stage-4.11/corrected-baseline/supabase/migrations",
+    "migrationCount": 5,
+    "localValidation": "5/5 migrations applied",
+    "rollback": "Separate forward migration or approved restore",
+    "postDeploymentTestsPrepared": true
+  },
+  "blockingReasons": [
+    "Project owner confirmation was not received",
+    "CLI still classifies project as production",
+    "No independent formal environment designation is available",
+    "Remote migration history remains empty",
+    "No deployment authorization was granted"
+  ]
+}

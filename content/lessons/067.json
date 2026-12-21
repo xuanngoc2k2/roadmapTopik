@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0",
+  "id": "topik2-day-67",
+  "day": 67,
+  "date": "2027-02-14",
+  "phase": 3,
+  "title": "Môi trường và tương lai",
+  "subtitle": "Tập trung 환경과 미래",
+  "difficulty": "TOPIK 3-4 intermediate",
+  "sourceBasis": [
+    "TOPIK Recipe TOPIK II — cấu trúc câu hỏi và chiến thuật",
+    "Nội dung học thuật gốc được xây dựng riêng cho hành trình này"
+  ],
+  "review": false,
+  "vocabulary": [
+    {
+      "korean": "친환경",
+      "vietnamese": "thân thiện môi trường",
+      "example": "「친환경」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「친환경」 được dùng để mô tả tình huống liên quan đến thân thiện môi trường.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "미래",
+      "vietnamese": "tương lai",
+      "example": "「미래」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「미래」 được dùng để mô tả tình huống liên quan đến tương lai.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "환경",
+      "vietnamese": "môi trường",
+      "example": "「환경」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「환경」 được dùng để mô tả tình huống liên quan đến môi trường.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "자원",
+      "vietnamese": "tài nguyên",
+      "example": "「자원」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「자원」 được dùng để mô tả tình huống liên quan đến tài nguyên.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "오염",
+      "vietnamese": "ô nhiễm",
+      "example": "「오염」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「오염」 được dùng để mô tả tình huống liên quan đến ô nhiễm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "재활용",
+      "vietnamese": "tái chế",
+      "example": "「재활용」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「재활용」 được dùng để mô tả tình huống liên quan đến tái chế.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "에너지",
+      "vietnamese": "năng lượng",
+      "example": "「에너지」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「에너지」 được dùng để mô tả tình huống liên quan đến năng lượng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "기후",
+      "vietnamese": "khí hậu",
+      "example": "「기후」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「기후」 được dùng để mô tả tình huống liên quan đến khí hậu.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "탄소",
+      "vietnamese": "carbon",
+      "example": "「탄소」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「탄소」 được dùng để mô tả tình huống liên quan đến carbon.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "보호하다",
+      "vietnamese": "bảo vệ",
+      "example": "「보호하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「보호하다」 được dùng để mô tả tình huống liên quan đến bảo vệ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "절약하다",
+      "vietnamese": "tiết kiệm",
+      "example": "「절약하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「절약하다」 được dùng để mô tả tình huống liên quan đến tiết kiệm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "기술",
+      "vietnamese": "công nghệ",
+      "example": "「기술」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「기술」 được dùng để mô tả tình huống liên quan đến công nghệ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "발전하다",
+      "vietnamese": "phát triển",
+      "example": "「발전하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「발전하다」 được dùng để mô tả tình huống liên quan đến phát triển.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "변화하다",
+      "vietnamese": "thay đổi",
+      "example": "「변화하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「변화하다」 được dùng để mô tả tình huống liên quan đến thay đổi.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "예측하다",
+      "vietnamese": "dự đoán",
+      "example": "「예측하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「예측하다」 được dùng để mô tả tình huống liên quan đến dự đoán.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "지속하다",
+      "vietnamese": "duy trì",
+      "example": "「지속하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「지속하다」 được dùng để mô tả tình huống liên quan đến duy trì.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "위기",
+      "vietnamese": "khủng hoảng",
+      "example": "「위기」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「위기」 được dùng để mô tả tình huống liên quan đến khủng hoảng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "대책",
+      "vietnamese": "biện pháp",
+      "example": "「대책」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「대책」 được dùng để mô tả tình huống liên quan đến biện pháp.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "실험하다",
+      "vietnamese": "thí nghiệm",
+      "example": "「실험하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「실험하다」 được dùng để mô tả tình huống liên quan đến thí nghiệm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "공해",
+      "vietnamese": "ô nhiễm",
+      "example": "「공해」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「공해」 được dùng để mô tả tình huống liên quan đến ô nhiễm.",
+      "masteryTarget": 80,
+      "review": true
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "-는다면",
+      "vietnamese": "Nếu… thì…",
+      "example": "참여한다면 규칙을 먼저 확인하세요.",
+      "exampleVietnamese": "Nếu tham gia, hãy kiểm tra quy tắc trước.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Môi trường và tương lai”."
+    },
+    {
+      "pattern": "-는 대신에",
+      "vietnamese": "Thay vì… / đổi lại…",
+      "example": "여행 대신 지역 행사를 선택했습니다.",
+      "exampleVietnamese": "Thay vì đi du lịch, tôi chọn sự kiện địa phương.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Môi trường và tương lai”."
+    },
+    {
+      "pattern": "-(으)ㄹ 뿐만 아니라",
+      "vietnamese": "Không chỉ… mà còn…",
+      "example": "기록할 뿐만 아니라 매주 검토합니다.",
+      "exampleVietnamese": "Không chỉ ghi chép mà còn xem lại hàng tuần.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Môi trường và tương lai”."
+    }
+  ],
+  "reading": {
+    "passageKorean": "최근 조사에 따르면 일상적인 습관을 꾸준히 관리하면 생활의 만족도가 높아질 수 있습니다. 다만 사람의 환경과 목표는 서로 다르기 때문에 자신에게 맞는 방법을 선택해야 합니다. 자료를 비교하고 실천 효과를 점검하는 과정이 필요합니다. 이 과정에서는 한 가지 결과만 확인하지 않고 여러 가능성을 비교해야 하며, 작은 변화도 꾸준히 기록하는 것이 좋습니다.",
+    "passageVietnamese": "Nội dung gốc do chương trình biên soạn lại bằng ngôn ngữ học thuật thân thiện, nhằm rèn luyện chiến lược đọc hiểu TOPIK cấp trung cấp mà không sao chép tài liệu có bản quyền.",
+    "questions": [
+      {
+        "id": "r-67-1",
+        "prompt": "Ý chính của đoạn văn là gì?",
+        "options": [
+          "Chỉ nên dùng một phương pháp",
+          "Lập kế hoạch và điều chỉnh theo tình huống",
+          "Không cần so sánh dữ liệu",
+          "Tránh mọi thay đổi"
+        ],
+        "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+        "explanation": "Đoạn văn nhấn mạnh kế hoạch, thực hiện đều đặn và linh hoạt theo tình huống."
+      },
+      {
+        "id": "r-67-2",
+        "prompt": "Điều gì được xem là yếu tố quan trọng?",
+        "options": [
+          "Tìm lựa chọn tốt hơn",
+          "Tránh so sánh",
+          "Chỉ dựa vào may mắn",
+          "Không học hỏi"
+        ],
+        "correctAnswer": "Tìm lựa chọn tốt hơn",
+        "explanation": "So sánh kinh nghiệm và dữ liệu là một trong các biện pháp được đề cập."
+      }
+    ]
+  },
+  "listening": {
+    "transcriptKorean": "오늘의 주제는 환경과 미래입니다. 작은 습관을 만들고 매주 점검하면 목표를 실천하는 데 도움이 됩니다. 어려운 점이 있으면 같은 상황의 다른 경험을 참고하고 필요한 지원을 요청하세요.",
+    "transcriptVietnamese": "Chủ đề hôm nay là Môi trường và tương lai. Việc tạo thói quen nhỏ và kiểm tra mỗi tuần giúp thực hiện mục tiêu dễ hơn. Nếu gặp khó khăn, hãy tham khảo kinh nghiệm trong tình huống tương tự và yêu cầu hỗ trợ cần thiết.",
+    "audioUrl": "",
+    "questions": [
+      {
+        "id": "l-67-1",
+        "prompt": "Người nói khuyên điều gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Bản transcript đề xuất thói quen nhỏ và kiểm tra mỗi tuần."
+      }
+    ],
+    "audioStatus": "Missing working licensed audio source"
+  },
+  "writing": {
+    "question": 51,
+    "type": "personal",
+    "prompt": "Viết một đoạn khoảng 100–200 chữ giới thiệu trải nghiệm của bạn liên quan đến Môi trường và tương lai.",
+    "rubric": [
+      "Phù hợp chủ đề",
+      "Câu liên kết rõ",
+      "Dùng ít nhất 3 cấu trúc đã học",
+      "Không lặp ý",
+      "Khoảng 100–200 chữ"
+    ]
+  },
+  "practice": [
+    {
+      "id": "q-67-1",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-는다면",
+        "-(으)므로",
+        "-는 데",
+        "-게 되다"
+      ],
+      "correctAnswer": "-는다면",
+      "explanation": "Cấu trúc -는다면 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-67-2",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-는 대신에",
+        "-는 김에",
+        "-(으)면서",
+        "-(으)려면"
+      ],
+      "correctAnswer": "-는 대신에",
+      "explanation": "Cấu trúc -는 대신에 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-67-3",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-67-4",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-67-5",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-67-6",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-67-7",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “에너지”?",
+      "options": [
+        "năng lượng",
+        "công nghệ",
+        "duy trì",
+        "ô nhiễm"
+      ],
+      "correctAnswer": "năng lượng",
+      "explanation": "“에너지” có nghĩa là năng lượng."
+    },
+    {
+      "id": "q-67-8",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “기후”?",
+      "options": [
+        "khí hậu",
+        "phát triển",
+        "khủng hoảng",
+        "thân thiện môi trường"
+      ],
+      "correctAnswer": "khí hậu",
+      "explanation": "“기후” có nghĩa là khí hậu."
+    }
+  ],
+  "assessment": {
+    "passingCriteria": {
+      "vocabulary": 80,
+      "grammar": 80,
+      "reading": 70,
+      "listening": 70,
+      "writing": "submittedAndRubricPasses",
+      "practice": 80,
+      "finalQuiz": 80
+    },
+    "dailyQuiz": [
+      {
+        "id": "quiz-67-q-67-6",
+        "skill": "listening",
+        "prompt": "Nội dung nghe đề xuất làm gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+      },
+      {
+        "id": "quiz-67-q-67-7",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “에너지”?",
+        "options": [
+          "năng lượng",
+          "công nghệ",
+          "duy trì",
+          "ô nhiễm"
+        ],
+        "correctAnswer": "năng lượng",
+        "explanation": "“에너지” có nghĩa là năng lượng."
+      },
+      {
+        "id": "quiz-67-q-67-8",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “기후”?",
+        "options": [
+          "khí hậu",
+          "phát triển",
+          "khủng hoảng",
+          "thân thiện môi trường"
+        ],
+        "correctAnswer": "khí hậu",
+        "explanation": "“기후” có nghĩa là khí hậu."
+      }
+    ]
+  },
+  "sourceStatus": "Cannot verify source — external textbook verification pending",
+  "nativeSpeakerReview": "Not performed"
+}

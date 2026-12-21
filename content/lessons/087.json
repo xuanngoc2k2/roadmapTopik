@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0",
+  "id": "topik2-day-87",
+  "day": 87,
+  "date": "2027-03-06",
+  "phase": 4,
+  "title": "Giáo dục và học tập",
+  "subtitle": "Tập trung 교육과 공부",
+  "difficulty": "TOPIK 3-4 intermediate",
+  "sourceBasis": [
+    "TOPIK Recipe TOPIK II — cấu trúc câu hỏi và chiến thuật",
+    "Nội dung học thuật gốc được xây dựng riêng cho hành trình này"
+  ],
+  "review": false,
+  "vocabulary": [
+    {
+      "korean": "계속하다",
+      "vietnamese": "tiếp tục",
+      "example": "「계속하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「계속하다」 được dùng để mô tả tình huống liên quan đến tiếp tục.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "성취하다",
+      "vietnamese": "đạt được",
+      "example": "「성취하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「성취하다」 được dùng để mô tả tình huống liên quan đến đạt được.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "수업",
+      "vietnamese": "buổi học",
+      "example": "「수업」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「수업」 được dùng để mô tả tình huống liên quan đến buổi học.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "강의",
+      "vietnamese": "bài giảng",
+      "example": "「강의」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「강의」 được dùng để mô tả tình huống liên quan đến bài giảng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "출석하다",
+      "vietnamese": "điểm danh",
+      "example": "「출석하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「출석하다」 được dùng để mô tả tình huống liên quan đến điểm danh.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "과제",
+      "vietnamese": "bài tập",
+      "example": "「과제」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「과제」 được dùng để mô tả tình huống liên quan đến bài tập.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "발표하다",
+      "vietnamese": "thuyết trình",
+      "example": "「발표하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「발표하다」 được dùng để mô tả tình huống liên quan đến thuyết trình.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "복습하다",
+      "vietnamese": "ôn lại",
+      "example": "「복습하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「복습하다」 được dùng để mô tả tình huống liên quan đến ôn lại.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "예습하다",
+      "vietnamese": "xem trước",
+      "example": "「예습하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「예습하다」 được dùng để mô tả tình huống liên quan đến xem trước.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "집중하다",
+      "vietnamese": "tập trung",
+      "example": "「집중하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「집중하다」 được dùng để mô tả tình huống liên quan đến tập trung.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "암기하다",
+      "vietnamese": "ghi nhớ",
+      "example": "「암기하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「암기하다」 được dùng để mô tả tình huống liên quan đến ghi nhớ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "이해하다",
+      "vietnamese": "hiểu",
+      "example": "「이해하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「이해하다」 được dùng để mô tả tình huống liên quan đến hiểu.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "질문하다",
+      "vietnamese": "đặt câu hỏi",
+      "example": "「질문하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「질문하다」 được dùng để mô tả tình huống liên quan đến đặt câu hỏi.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "토론하다",
+      "vietnamese": "thảo luận",
+      "example": "「토론하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「토론하다」 được dùng để mô tả tình huống liên quan đến thảo luận.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "성적",
+      "vietnamese": "thành tích",
+      "example": "「성적」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「성적」 được dùng để mô tả tình huống liên quan đến thành tích.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "목표",
+      "vietnamese": "mục tiêu",
+      "example": "「목표」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「목표」 được dùng để mô tả tình huống liên quan đến mục tiêu.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "합격하다",
+      "vietnamese": "đỗ",
+      "example": "「합격하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「합격하다」 được dùng để mô tả tình huống liên quan đến đỗ.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "시험",
+      "vietnamese": "kỳ thi",
+      "example": "「시험」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「시험」 được dùng để mô tả tình huống liên quan đến kỳ thi.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "준비하다",
+      "vietnamese": "chuẩn bị",
+      "example": "「준비하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「준비하다」 được dùng để mô tả tình huống liên quan đến chuẩn bị.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "효율적이다",
+      "vietnamese": "hiệu quả",
+      "example": "「효율적이다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「효율적이다」 được dùng để mô tả tình huống liên quan đến hiệu quả.",
+      "masteryTarget": 80,
+      "review": true
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "-(으)면서",
+      "vietnamese": "Vừa… vừa…",
+      "example": "문제를 분석하면서 해결 방법을 찾습니다.",
+      "exampleVietnamese": "Trong khi phân tích vấn đề, tôi tìm cách giải quyết.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Giáo dục và học tập”."
+    },
+    {
+      "pattern": "-고 나서",
+      "vietnamese": "Sau khi…",
+      "example": "자료를 읽고 나서 의견을 정리합니다.",
+      "exampleVietnamese": "Sau khi đọc tài liệu, tôi sắp xếp ý kiến.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Giáo dục và học tập”."
+    },
+    {
+      "pattern": "-(으)ㄴ/는 반면에",
+      "vietnamese": "Trong khi… mặt khác…",
+      "example": "장점이 있는 반면에 한계도 있습니다.",
+      "exampleVietnamese": "Trong khi có ưu điểm, cũng có hạn chế.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Giáo dục và học tập”."
+    }
+  ],
+  "reading": {
+    "passageKorean": "여러 분야의 전문가들은 꾸준한 계획과 점검이 장기적인 변화를 만든다고 말합니다. 한 번의 노력을 실행한 뒤 멈추는 것보다 작은 목표를 반복하고 결과를 기록하는 방식이 효과적입니다. 이때 개인의 상황에 맞는 기준을 세워야 합니다. 따라서 성과를 판단할 때는 장단점을 함께 살피고 다음 계획을 현실적으로 조정하는 태도가 필요합니다.",
+    "passageVietnamese": "Nội dung gốc do chương trình biên soạn lại bằng ngôn ngữ học thuật thân thiện, nhằm rèn luyện chiến lược đọc hiểu TOPIK cấp trung cấp mà không sao chép tài liệu có bản quyền.",
+    "questions": [
+      {
+        "id": "r-87-1",
+        "prompt": "Ý chính của đoạn văn là gì?",
+        "options": [
+          "Chỉ nên dùng một phương pháp",
+          "Lập kế hoạch và điều chỉnh theo tình huống",
+          "Không cần so sánh dữ liệu",
+          "Tránh mọi thay đổi"
+        ],
+        "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+        "explanation": "Đoạn văn nhấn mạnh kế hoạch, thực hiện đều đặn và linh hoạt theo tình huống."
+      },
+      {
+        "id": "r-87-2",
+        "prompt": "Điều gì được xem là yếu tố quan trọng?",
+        "options": [
+          "Tìm lựa chọn tốt hơn",
+          "Tránh so sánh",
+          "Chỉ dựa vào may mắn",
+          "Không học hỏi"
+        ],
+        "correctAnswer": "Tìm lựa chọn tốt hơn",
+        "explanation": "So sánh kinh nghiệm và dữ liệu là một trong các biện pháp được đề cập."
+      }
+    ]
+  },
+  "listening": {
+    "transcriptKorean": "오늘의 주제는 교육과 공부입니다. 작은 습관을 만들고 매주 점검하면 목표를 실천하는 데 도움이 됩니다. 어려운 점이 있으면 같은 상황의 다른 경험을 참고하고 필요한 지원을 요청하세요.",
+    "transcriptVietnamese": "Chủ đề hôm nay là Giáo dục và học tập. Việc tạo thói quen nhỏ và kiểm tra mỗi tuần giúp thực hiện mục tiêu dễ hơn. Nếu gặp khó khăn, hãy tham khảo kinh nghiệm trong tình huống tương tự và yêu cầu hỗ trợ cần thiết.",
+    "audioUrl": "",
+    "questions": [
+      {
+        "id": "l-87-1",
+        "prompt": "Người nói khuyên điều gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Bản transcript đề xuất thói quen nhỏ và kiểm tra mỗi tuần."
+      }
+    ],
+    "audioStatus": "Missing working licensed audio source"
+  },
+  "writing": {
+    "question": 52,
+    "type": "explanatory",
+    "prompt": "Viết khoảng 200–300 chữ phân tích hoặc giải thích chủ đề Giáo dục và học tập bằng tiếng Hàn.",
+    "rubric": [
+      "Trả lời đúng chủ đề",
+      "Sử dụng dữ liệu/so sánh hợp lý",
+      "Cấu trúc 3 phần",
+      "Ngữ pháp chính xác",
+      "Khoảng 200–300 chữ"
+    ]
+  },
+  "practice": [
+    {
+      "id": "q-87-1",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-(으)면서",
+        "-고 말다",
+        "-는 김에",
+        "-(으)면서"
+      ],
+      "correctAnswer": "-(으)면서",
+      "explanation": "Cấu trúc -(으)면서 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-87-2",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-고 나서",
+        "-(으)ㄹ지라도",
+        "-(으)ㄹ수록",
+        "-고 나서"
+      ],
+      "correctAnswer": "-고 나서",
+      "explanation": "Cấu trúc -고 나서 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-87-3",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-87-4",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-87-5",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-87-6",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-87-7",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “발표하다”?",
+      "options": [
+        "thuyết trình",
+        "hiểu",
+        "mục tiêu",
+        "hiệu quả"
+      ],
+      "correctAnswer": "thuyết trình",
+      "explanation": "“발표하다” có nghĩa là thuyết trình."
+    },
+    {
+      "id": "q-87-8",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “복습하다”?",
+      "options": [
+        "ôn lại",
+        "đặt câu hỏi",
+        "đỗ",
+        "tiếp tục"
+      ],
+      "correctAnswer": "ôn lại",
+      "explanation": "“복습하다” có nghĩa là ôn lại."
+    }
+  ],
+  "assessment": {
+    "passingCriteria": {
+      "vocabulary": 80,
+      "grammar": 80,
+      "reading": 70,
+      "listening": 70,
+      "writing": "submittedAndRubricPasses",
+      "practice": 80,
+      "finalQuiz": 80
+    },
+    "dailyQuiz": [
+      {
+        "id": "quiz-87-q-87-6",
+        "skill": "listening",
+        "prompt": "Nội dung nghe đề xuất làm gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+      },
+      {
+        "id": "quiz-87-q-87-7",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “발표하다”?",
+        "options": [
+          "thuyết trình",
+          "hiểu",
+          "mục tiêu",
+          "hiệu quả"
+        ],
+        "correctAnswer": "thuyết trình",
+        "explanation": "“발표하다” có nghĩa là thuyết trình."
+      },
+      {
+        "id": "quiz-87-q-87-8",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “복습하다”?",
+        "options": [
+          "ôn lại",
+          "đặt câu hỏi",
+          "đỗ",
+          "tiếp tục"
+        ],
+        "correctAnswer": "ôn lại",
+        "explanation": "“복습하다” có nghĩa là ôn lại."
+      }
+    ]
+  },
+  "sourceStatus": "Cannot verify source — external textbook verification pending",
+  "nativeSpeakerReview": "Not performed"
+}

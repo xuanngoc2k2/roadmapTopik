@@ -1,0 +1,12 @@
+{
+  "staticRlsMigration": "PASS",
+  "supabaseCredentialsConfigured": "BLOCKED",
+  "aiCredentialsConfigured": "BLOCKED",
+  "serviceRoleInBrowser": "PASS",
+  "aiKeyInBrowser": "PASS",
+  "forbiddenClassAttributes": [],
+  "liveRlsTest": "BLOCKED",
+  "liveUserIsolationTest": "BLOCKED",
+  "liveRpcAuthorizationTest": "BLOCKED",
+  "status": "BLOCKED_LIVE_VERIFICATION"
+}

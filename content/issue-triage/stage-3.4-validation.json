@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-11T13:12:55.350Z",
+  "originalProposalCount": 441,
+  "originalHighPriorityCount": 426,
+  "uniqueIssueCount": 18,
+  "safeCorrectionsApplied": 0,
+  "humanQueueItems": 441,
+  "lessonFiles": 142,
+  "duplicateLessonIds": [],
+  "invalidAnswerReferences": [],
+  "archiveMatches": true,
+  "backupCompared": true,
+  "modifiedLessonFiles": [],
+  "lessonsModified": 0,
+  "lessonsUnchanged": 142,
+  "passed": true
+}

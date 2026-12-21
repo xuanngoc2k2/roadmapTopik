@@ -1,0 +1,33 @@
+{
+  "validatedAt": "2026-12-11T17:03:18.120Z",
+  "providerKeyConfigured": false,
+  "liveProviderTest": "BLOCKED_MISSING_AI_KEY",
+  "mockProviderTest": "TESTED_ROUTE_SCHEMA",
+  "checks": {
+    "routeServerSide": true,
+    "noBrowserApiKeyExposure": true,
+    "structuredValidation": true,
+    "rateLimiting": true,
+    "timeout": true,
+    "mockMode": true,
+    "migrationTables": true,
+    "rls": true,
+    "dedupe": true,
+    "frozenLessonCount": true
+  },
+  "featureStatus": {
+    "contextAwareTutor": "IMPLEMENTED",
+    "vocabularyAssistant": "IMPLEMENTED_MOCK",
+    "grammarAssistant": "IMPLEMENTED_MOCK",
+    "readingAssistant": "IMPLEMENTED_MOCK",
+    "writingQ53Q54Assistant": "IMPLEMENTED_MOCK",
+    "errorNotebook": "IMPLEMENTED_LOCAL_AND_DATABASE_MIGRATION",
+    "practiceGenerator": "IMPLEMENTED_MOCK_VALIDATION",
+    "conversationHistory": "IMPLEMENTED_LOCAL",
+    "providerTimeoutRetry": "IMPLEMENTED_TIMEOUT_RETRY_BY_RESUBMISSION",
+    "liveRLS": "BLOCKED_MISSING_SUPABASE_CREDENTIALS"
+  },
+  "curriculumModified": false,
+  "frozenVersion": "curriculum-freeze-20261211-v1",
+  "passed": true
+}

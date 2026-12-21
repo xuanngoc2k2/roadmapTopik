@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-12-11T13:52:53.449Z",
+  "lessonLoadCount": 142,
+  "activityCoverage": {
+    "vocabulary": 142,
+    "grammar": 142,
+    "reading": 142,
+    "listening": 142,
+    "writing": 142,
+    "practice": 142,
+    "quiz": 142
+  },
+  "invalidAnswerReferences": [],
+  "scoreCases": [
+    {
+      "name": "80 percent pass",
+      "score": 80,
+      "passed": true
+    },
+    {
+      "name": "79 percent fail",
+      "score": 79,
+      "passed": false
+    },
+    {
+      "name": "empty submission fail",
+      "score": 0,
+      "passed": false
+    },
+    {
+      "name": "invalid answer reference reject",
+      "score": 0,
+      "passed": false
+    }
+  ],
+  "frozenChecksumStatus": "PASS",
+  "archiveHashStatus": "PASS",
+  "archiveMatches": true,
+  "missingAudioCount": 142,
+  "curriculumModified": false,
+  "status": "PASS"
+}

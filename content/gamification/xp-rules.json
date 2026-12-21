@@ -1,0 +1,16 @@
+{
+  "timezonePolicy": "Asia/Ho_Chi_Minh",
+  "serverAuthoritative": true,
+  "duplicatePolicy": "Unique (user_id, idempotency_key)",
+  "rewards": {
+    "vocabulary": 10,
+    "grammar": 10,
+    "reading": 15,
+    "listening": 15,
+    "writing": 20,
+    "practice": 15,
+    "final_quiz": 25,
+    "daily_lesson": 50,
+    "review_session": 20
+  }
+}

@@ -1,0 +1,9 @@
+Dashboard: topik-ii-platform-staging | topik-ii-platform
+Project ref: gohhwhlrxspqpegjjiie
+Region supplied: ap-south-1
+CLI project list: ACTIVE_HEALTHY
+Current env URL: https://pzloihvuvqkbwnclkhlz.supabase.co
+Historical build artifact URL: https://gohhwhlrxspqpegjjiie.supabase.co
+Remote migration history: empty for all five local migrations
+Public schema dump: default setup only; 63 lines
+No SQL, migration push, reset or project modification performed.

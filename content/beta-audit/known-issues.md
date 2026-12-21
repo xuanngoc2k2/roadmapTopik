@@ -1,0 +1,8 @@
+- **CRITICAL** — Live Supabase credentials unavailable; live RLS, auth, persistence, concurrency and RPC authorization are untested.
+- **CRITICAL** — No real AI provider key configured; live inference, Korean quality and timeout behavior remain untested.
+- **HIGH** — All 142 lessons lack verified listening audio.
+- **HIGH** — Frozen curriculum has not received native-speaker or official-source academic verification.
+- **HIGH** — Gamification and AI server migrations require live staging application and testing.
+- **MEDIUM** — Browser E2E and responsive/accessibility testing have not been completed.
+- **MEDIUM** — Password reset is not implemented.
+- **MEDIUM** — AI conversations and error notebook server persistence have not been live-verified.

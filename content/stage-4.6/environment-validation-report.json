@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-12-12T00:15:01.050622",
+  "variables": {
+    "NEXT_PUBLIC_SUPABASE_URL": {
+      "configured": false,
+      "secret": false,
+      "browserVisible": true
+    },
+    "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": {
+      "configured": false,
+      "secret": false,
+      "browserVisible": true
+    },
+    "SUPABASE_URL": {
+      "configured": false,
+      "secret": false,
+      "browserVisible": false
+    },
+    "SUPABASE_SERVICE_ROLE_KEY": {
+      "configured": false,
+      "secret": true,
+      "browserVisible": false
+    },
+    "AI_PROVIDER": {
+      "configured": false,
+      "secret": false,
+      "browserVisible": false
+    },
+    "AI_PROVIDER_URL": {
+      "configured": false,
+      "secret": false,
+      "browserVisible": false
+    },
+    "AI_MODEL": {
+      "configured": false,
+      "secret": false,
+      "browserVisible": false
+    },
+    "AI_API_KEY": {
+      "configured": false,
+      "secret": true,
+      "browserVisible": false
+    },
+    "OPENAI_API_KEY": {
+      "configured": false,
+      "secret": true,
+      "browserVisible": false
+    }
+  },
+  "status": "BLOCKED_MISSING_SUPABASE_AND_AI_CREDENTIALS",
+  "secretsPrinted": false
+}

@@ -1,0 +1,46 @@
+{
+  "stage": "4.10",
+  "projectRef": "pzloihvuvqkbwnclkhlz",
+  "projectName": "topik-ii-staging",
+  "projectUrl": "https://pzloihvuvqkbwnclkhlz.supabase.co",
+  "migrationFile": "supabase/migrations/202612120001_migration_remediation.sql",
+  "testFile": "stage-4.9/remediation-tests.sql",
+  "finalDecision": "BLOCKED",
+  "environment": {
+    "envUrlMatchesStaging": true,
+    "publishableKeyConfigured": true,
+    "previousProjectUrlPresent": false,
+    "previousProjectLinked": false,
+    "cliEnvironmentClassification": "production",
+    "dashboardStagingIntentConfirmed": false
+  },
+  "cli": {
+    "authenticated": true,
+    "projectLinked": true,
+    "migrationHistoryVerified": true,
+    "remoteHistoryEmpty": true,
+    "publicSchemaDumpVerified": true,
+    "dryRunCompleted": true
+  },
+  "deployment": {
+    "executed": false,
+    "databaseReset": false,
+    "destructiveCommandsUsed": false,
+    "migrationRepairUsed": false,
+    "historicalMigrationsModified": false
+  },
+  "tests": {
+    "liveRls": "BLOCKED",
+    "liveRpc": "BLOCKED",
+    "applicationIntegration": "BLOCKED",
+    "twoTestAccounts": false
+  },
+  "blockers": [
+    "Supabase CLI continues to classify pzloihvuvqkbwnclkhlz as production",
+    "Remote migration history is empty for every local migration",
+    "202612110001_stage2.sql contains invalid PL/pgSQL syntax",
+    "Stage 4.11 requires an independently reviewed corrected staging bootstrap baseline",
+    "Dashboard/project-owner confirmation of staging intent is unavailable"
+  ],
+  "frozenCurriculumModified": false
+}

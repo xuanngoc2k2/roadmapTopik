@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0",
+  "id": "topik2-day-16",
+  "day": 16,
+  "date": "2026-12-25",
+  "phase": 1,
+  "title": "Công việc và sự nghiệp",
+  "subtitle": "Tập trung 직장과 경력",
+  "difficulty": "TOPIK 3 foundation",
+  "sourceBasis": [
+    "TOPIK Recipe TOPIK II — cấu trúc câu hỏi và chiến thuật",
+    "Nội dung học thuật gốc được xây dựng riêng cho hành trình này"
+  ],
+  "review": false,
+  "vocabulary": [
+    {
+      "korean": "마감",
+      "vietnamese": "hạn chót",
+      "example": "「마감」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「마감」 được dùng để mô tả tình huống liên quan đến hạn chót.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "보고하다",
+      "vietnamese": "báo cáo",
+      "example": "「보고하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「보고하다」 được dùng để mô tả tình huống liên quan đến báo cáo.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "협상하다",
+      "vietnamese": "đàm phán",
+      "example": "「협상하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「협상하다」 được dùng để mô tả tình huống liên quan đến đàm phán.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "책임",
+      "vietnamese": "trách nhiệm",
+      "example": "「책임」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「책임」 được dùng để mô tả tình huống liên quan đến trách nhiệm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "결과",
+      "vietnamese": "kết quả",
+      "example": "「결과」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「결과」 được dùng để mô tả tình huống liên quan đến kết quả.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "능력",
+      "vietnamese": "năng lực",
+      "example": "「능력」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「능력」 được dùng để mô tả tình huống liên quan đến năng lực.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "경력",
+      "vietnamese": "kinh nghiệm",
+      "example": "「경력」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「경력」 được dùng để mô tả tình huống liên quan đến kinh nghiệm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "지원하다",
+      "vietnamese": "ứng tuyển",
+      "example": "「지원하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「지원하다」 được dùng để mô tả tình huống liên quan đến ứng tuyển.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "채용하다",
+      "vietnamese": "tuyển dụng",
+      "example": "「채용하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「채용하다」 được dùng để mô tả tình huống liên quan đến tuyển dụng.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "승진하다",
+      "vietnamese": "thăng tiến",
+      "example": "「승진하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「승진하다」 được dùng để mô tả tình huống liên quan đến thăng tiến.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "퇴근하다",
+      "vietnamese": "tan tầm",
+      "example": "「퇴근하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「퇴근하다」 được dùng để mô tả tình huống liên quan đến tan tầm.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "근무하다",
+      "vietnamese": "làm việc",
+      "example": "「근무하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「근무하다」 được dùng để mô tả tình huống liên quan đến làm việc.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "동료",
+      "vietnamese": "đồng nghiệp",
+      "example": "「동료」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「동료」 được dùng để mô tả tình huống liên quan đến đồng nghiệp.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "평가하다",
+      "vietnamese": "đánh giá",
+      "example": "「평가하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「평가하다」 được dùng để mô tả tình huống liên quan đến đánh giá.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "개선하다",
+      "vietnamese": "cải thiện",
+      "example": "「개선하다」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「개선하다」 được dùng để mô tả tình huống liên quan đến cải thiện.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "회사",
+      "vietnamese": "công ty",
+      "example": "「회사」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「회사」 được dùng để mô tả tình huống liên quan đến công ty.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "업무",
+      "vietnamese": "công việc",
+      "example": "「업무」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「업무」 được dùng để mô tả tình huống liên quan đến công việc.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "직원",
+      "vietnamese": "nhân viên",
+      "example": "「직원」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「직원」 được dùng để mô tả tình huống liên quan đến nhân viên.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "회의",
+      "vietnamese": "cuộc họp",
+      "example": "「회의」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「회의」 được dùng để mô tả tình huống liên quan đến cuộc họp.",
+      "masteryTarget": 80,
+      "review": true
+    },
+    {
+      "korean": "계약",
+      "vietnamese": "hợp đồng",
+      "example": "「계약」은 상황을 설명할 때 사용하는 표현입니다.",
+      "exampleVietnamese": "Từ 「계약」 được dùng để mô tả tình huống liên quan đến hợp đồng.",
+      "masteryTarget": 80,
+      "review": true
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "-(으)ㄴ/는 반면에",
+      "vietnamese": "Trong khi… mặt khác…",
+      "example": "장점이 있는 반면에 한계도 있습니다.",
+      "exampleVietnamese": "Trong khi có ưu điểm, cũng có hạn chế.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Công việc và sự nghiệp”."
+    },
+    {
+      "pattern": "-더니",
+      "vietnamese": "Mới rồi… và nhận ra…",
+      "example": "조금 더 자주 보더니 실력이 늘었습니다.",
+      "exampleVietnamese": "Lần gần đây tiếp xúc nhiều hơn, tôi nhận ra trình độ tiến bộ.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Công việc và sự nghiệp”."
+    },
+    {
+      "pattern": "-게 되다",
+      "vietnamese": "Trở nên… / rơi vào tình huống…",
+      "example": "매일 연습하게 되었습니다.",
+      "exampleVietnamese": "Tôi đã trở nên luyện tập mỗi ngày.",
+      "explanation": "Cấu trúc được dùng để mô tả quan hệ logic hoặc trạng thái trong chủ đề “Công việc và sự nghiệp”."
+    }
+  ],
+  "reading": {
+    "passageKorean": "여러 분야의 전문가들은 꾸준한 계획과 점검이 장기적인 변화를 만든다고 말합니다. 한 번의 노력을 실행한 뒤 멈추는 것보다 작은 목표를 반복하고 결과를 기록하는 방식이 효과적입니다. 이때 개인의 상황에 맞는 기준을 세워야 합니다. 따라서 성과를 판단할 때는 장단점을 함께 살피고 다음 계획을 현실적으로 조정하는 태도가 필요합니다.",
+    "passageVietnamese": "Nội dung gốc do chương trình biên soạn lại bằng ngôn ngữ học thuật thân thiện, nhằm rèn luyện chiến lược đọc hiểu TOPIK cấp trung cấp mà không sao chép tài liệu có bản quyền.",
+    "questions": [
+      {
+        "id": "r-16-1",
+        "prompt": "Ý chính của đoạn văn là gì?",
+        "options": [
+          "Chỉ nên dùng một phương pháp",
+          "Lập kế hoạch và điều chỉnh theo tình huống",
+          "Không cần so sánh dữ liệu",
+          "Tránh mọi thay đổi"
+        ],
+        "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+        "explanation": "Đoạn văn nhấn mạnh kế hoạch, thực hiện đều đặn và linh hoạt theo tình huống."
+      },
+      {
+        "id": "r-16-2",
+        "prompt": "Điều gì được xem là yếu tố quan trọng?",
+        "options": [
+          "Tìm lựa chọn tốt hơn",
+          "Tránh so sánh",
+          "Chỉ dựa vào may mắn",
+          "Không học hỏi"
+        ],
+        "correctAnswer": "Tìm lựa chọn tốt hơn",
+        "explanation": "So sánh kinh nghiệm và dữ liệu là một trong các biện pháp được đề cập."
+      }
+    ]
+  },
+  "listening": {
+    "transcriptKorean": "오늘의 주제는 직장과 경력입니다. 작은 습관을 만들고 매주 점검하면 목표를 실천하는 데 도움이 됩니다. 어려운 점이 있으면 같은 상황의 다른 경험을 참고하고 필요한 지원을 요청하세요.",
+    "transcriptVietnamese": "Chủ đề hôm nay là Công việc và sự nghiệp. Việc tạo thói quen nhỏ và kiểm tra mỗi tuần giúp thực hiện mục tiêu dễ hơn. Nếu gặp khó khăn, hãy tham khảo kinh nghiệm trong tình huống tương tự và yêu cầu hỗ trợ cần thiết.",
+    "audioUrl": "",
+    "questions": [
+      {
+        "id": "l-16-1",
+        "prompt": "Người nói khuyên điều gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Bản transcript đề xuất thói quen nhỏ và kiểm tra mỗi tuần."
+      }
+    ],
+    "audioStatus": "Missing working licensed audio source"
+  },
+  "writing": {
+    "question": 51,
+    "type": "personal",
+    "prompt": "Viết một đoạn khoảng 100–200 chữ giới thiệu trải nghiệm của bạn liên quan đến Công việc và sự nghiệp.",
+    "rubric": [
+      "Phù hợp chủ đề",
+      "Câu liên kết rõ",
+      "Dùng ít nhất 3 cấu trúc đã học",
+      "Không lặp ý",
+      "Khoảng 100–200 chữ"
+    ]
+  },
+  "practice": [
+    {
+      "id": "q-16-1",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-(으)ㄴ/는 반면에",
+        "-(으)ㄹ지라도",
+        "-(으)ㄹ수록",
+        "-고 나서"
+      ],
+      "correctAnswer": "-(으)ㄴ/는 반면에",
+      "explanation": "Cấu trúc -(으)ㄴ/는 반면에 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-16-2",
+      "skill": "grammar",
+      "prompt": "Cấu trúc nào phù hợp nhất: “____는 습관이 중요합니다.”",
+      "options": [
+        "-더니",
+        "-는 한",
+        "-아/어 놓다",
+        "-(으)ㄴ/는 반면에"
+      ],
+      "correctAnswer": "-더니",
+      "explanation": "Cấu trúc -더니 phù hợp để diễn đạt nội dung ngữ pháp đã học."
+    },
+    {
+      "id": "q-16-3",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-16-4",
+      "skill": "reading",
+      "prompt": "Đoạn đọc nhấn mạnh điều gì?",
+      "options": [
+        "Chỉ nên dùng một phương pháp",
+        "Lập kế hoạch và điều chỉnh theo tình huống",
+        "Không cần so sánh dữ liệu",
+        "Tránh mọi thay đổi"
+      ],
+      "correctAnswer": "Lập kế hoạch và điều chỉnh theo tình huống",
+      "explanation": "Ý chính là lập kế hoạch, thực hiện đều đặn và điều chỉnh theo tình huống."
+    },
+    {
+      "id": "q-16-5",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-16-6",
+      "skill": "listening",
+      "prompt": "Nội dung nghe đề xuất làm gì?",
+      "options": [
+        "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "Không lập kế hoạch",
+        "Chỉ sử dụng một nguồn",
+        "Tránh yêu cầu hỗ trợ"
+      ],
+      "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+      "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+    },
+    {
+      "id": "q-16-7",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “경력”?",
+      "options": [
+        "kinh nghiệm",
+        "làm việc",
+        "công ty",
+        "hợp đồng"
+      ],
+      "correctAnswer": "kinh nghiệm",
+      "explanation": "“경력” có nghĩa là kinh nghiệm."
+    },
+    {
+      "id": "q-16-8",
+      "skill": "vocabulary",
+      "prompt": "Từ nào có nghĩa gần với “지원하다”?",
+      "options": [
+        "ứng tuyển",
+        "đồng nghiệp",
+        "công việc",
+        "hạn chót"
+      ],
+      "correctAnswer": "ứng tuyển",
+      "explanation": "“지원하다” có nghĩa là ứng tuyển."
+    }
+  ],
+  "assessment": {
+    "passingCriteria": {
+      "vocabulary": 80,
+      "grammar": 80,
+      "reading": 70,
+      "listening": 70,
+      "writing": "submittedAndRubricPasses",
+      "practice": 80,
+      "finalQuiz": 80
+    },
+    "dailyQuiz": [
+      {
+        "id": "quiz-16-q-16-6",
+        "skill": "listening",
+        "prompt": "Nội dung nghe đề xuất làm gì?",
+        "options": [
+          "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+          "Không lập kế hoạch",
+          "Chỉ sử dụng một nguồn",
+          "Tránh yêu cầu hỗ trợ"
+        ],
+        "correctAnswer": "Tạo thói quen nhỏ và kiểm tra thường xuyên",
+        "explanation": "Nghe nhấn mạnh việc đặt thói quen nhỏ, kiểm tra định kỳ và tìm hỗ trợ."
+      },
+      {
+        "id": "quiz-16-q-16-7",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “경력”?",
+        "options": [
+          "kinh nghiệm",
+          "làm việc",
+          "công ty",
+          "hợp đồng"
+        ],
+        "correctAnswer": "kinh nghiệm",
+        "explanation": "“경력” có nghĩa là kinh nghiệm."
+      },
+      {
+        "id": "quiz-16-q-16-8",
+        "skill": "vocabulary",
+        "prompt": "Từ nào có nghĩa gần với “지원하다”?",
+        "options": [
+          "ứng tuyển",
+          "đồng nghiệp",
+          "công việc",
+          "hạn chót"
+        ],
+        "correctAnswer": "ứng tuyển",
+        "explanation": "“지원하다” có nghĩa là ứng tuyển."
+      }
+    ]
+  },
+  "sourceStatus": "Cannot verify source — external textbook verification pending",
+  "nativeSpeakerReview": "Not performed"
+}

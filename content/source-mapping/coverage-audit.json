@@ -1,0 +1,225 @@
+{
+  "generatedAt": "2026-12-11T13:00:35.867Z",
+  "lessonCount": 142,
+  "vocabulary": {
+    "averageItems": 19.12,
+    "uniqueWords": 222,
+    "repeatedUniqueWords": 222,
+    "duplicatesWithinLessons": 0,
+    "spacedRepetitionSamples": [
+      {
+        "word": "일과",
+        "count": 11
+      },
+      {
+        "word": "습관",
+        "count": 20
+      },
+      {
+        "word": "약속",
+        "count": 11
+      },
+      {
+        "word": "출발하다",
+        "count": 23
+      },
+      {
+        "word": "도착하다",
+        "count": 24
+      },
+      {
+        "word": "준비하다",
+        "count": 24
+      },
+      {
+        "word": "바쁘다",
+        "count": 12
+      },
+      {
+        "word": "여유",
+        "count": 12
+      },
+      {
+        "word": "지속하다",
+        "count": 23
+      },
+      {
+        "word": "계획하다",
+        "count": 12
+      },
+      {
+        "word": "실천하다",
+        "count": 12
+      },
+      {
+        "word": "조절하다",
+        "count": 11
+      },
+      {
+        "word": "규칙적이다",
+        "count": 11
+      },
+      {
+        "word": "피곤하다",
+        "count": 11
+      },
+      {
+        "word": "휴식",
+        "count": 11
+      },
+      {
+        "word": "효과",
+        "count": 23
+      },
+      {
+        "word": "환경",
+        "count": 24
+      },
+      {
+        "word": "상태",
+        "count": 12
+      },
+      {
+        "word": "변화",
+        "count": 24
+      },
+      {
+        "word": "관리하다",
+        "count": 11
+      },
+      {
+        "word": "서로",
+        "count": 12
+      },
+      {
+        "word": "의견",
+        "count": 34
+      },
+      {
+        "word": "갈등",
+        "count": 12
+      },
+      {
+        "word": "이해하다",
+        "count": 23
+      },
+      {
+        "word": "배려하다",
+        "count": 11
+      },
+      {
+        "word": "존중하다",
+        "count": 11
+      },
+      {
+        "word": "협력하다",
+        "count": 11
+      },
+      {
+        "word": "친절하다",
+        "count": 11
+      },
+      {
+        "word": "감사하다",
+        "count": 12
+      },
+      {
+        "word": "신뢰",
+        "count": 12
+      }
+    ],
+    "assessment": "NEEDS_SOURCE — repetition patterns are mechanically generated and must be checked against a source-based prerequisite map."
+  },
+  "grammar": {
+    "averageItems": 3.22,
+    "phaseDistribution": [
+      {
+        "phase": 1,
+        "averageGrammarItems": 2.85
+      },
+      {
+        "phase": 2,
+        "averageGrammarItems": 2.8
+      },
+      {
+        "phase": 3,
+        "averageGrammarItems": 2.84
+      },
+      {
+        "phase": 4,
+        "averageGrammarItems": 2.84
+      },
+      {
+        "phase": 5,
+        "averageGrammarItems": 4
+      },
+      {
+        "phase": 6,
+        "averageGrammarItems": 4
+      }
+    ],
+    "assessment": "NEEDS_NATIVE_REVIEW — grammar order and prerequisites are not source-verified."
+  },
+  "reading": {
+    "assessment": "PARTIAL — passages are original but limited and generated in one repeating pattern; difficulty progression is not verified."
+  },
+  "listening": {
+    "assessment": "MISSING — no 142 lessons have a working external recording; only transcript text is available."
+  },
+  "writing": {
+    "distribution": {
+      "51": 70,
+      "52": 32,
+      "53": 33,
+      "54": 7
+    },
+    "assessment": "STRUCTURALLY PRESENT but source authenticity and rubrics require native/official review."
+  },
+  "reviewDays": {
+    "count": 25,
+    "lessonNumbers": [
+      7,
+      14,
+      20,
+      21,
+      28,
+      35,
+      42,
+      45,
+      49,
+      56,
+      63,
+      70,
+      77,
+      84,
+      91,
+      95,
+      98,
+      105,
+      112,
+      119,
+      120,
+      126,
+      133,
+      140,
+      142
+    ]
+  },
+  "phaseCounts": {
+    "1": 20,
+    "2": 25,
+    "3": 25,
+    "4": 25,
+    "5": 25,
+    "6": 22
+  },
+  "issues": [
+    "Q54 practice coverage may be insufficient",
+    "Several vocabulary items recur excessively without explicit source-verified spaced repetition rules"
+  ],
+  "statuses": {
+    "verification": "NEEDS_SOURCE",
+    "nativeReview": "NOT_PERFORMED",
+    "curriculumImport": "NOT_RECOMMENDED_BEFORE_SOURCE_INTEGRATION"
+  }
+}
